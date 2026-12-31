@@ -86,12 +86,12 @@ export const BESTIARY_ENTRIES: BossBestiaryEntry[] = [
     category: 'Sub-Boss',
     location: 'Mine (+ 2× Red Bone)',
     hp: '6,000 HP',
-    expAndGp: '504 EXP · 15 GP',
+    expAndGp: '1,134 EXP total (Jinn 504 + 2× Red Bone 315 each) · 15 GP',
     weakness: 'None',
     immunities: 'Fire, Silence, Sleep, Paralysis, Petrify, Doom',
-    statusThreats: 'Blind counter (reported), Hypno-sleep (Sleep), Flame Pillar (heavy Fire damage to both allies), Dragon Cut, Beam, Fire',
+    statusThreats: 'Flame Pillar (heavy Fire damage to both allies), Beam (Sleep), Hypno-sleep (Sleep), Dragon Cut, Fire',
     tactics:
-      'With Reuben (Lv. 23), clear the two Red Bones first with Thunder, Blizzard, or Mega Grenades. Jinn resists Fire. Use Thunder or Quake if Blind makes your weapon strikes miss. Use Heal for Blind or Sleep and Cure to recover HP after Flame Pillar.',
+      'With Reuben (Lv. 23), clear the two Red Bones first with Thunder, Blizzard, or Mega Grenades (clearing Jinn and both Red Bones awards 1,134 EXP total). Jinn resists Fire, so attack with Thunder, Quake, the Battle Axe, or Reuben’s Morning Star. Use Heal to clear Sleep from Beam and Cure to recover HP after Flame Pillar.',
   },
   {
     id: 'boss-08',

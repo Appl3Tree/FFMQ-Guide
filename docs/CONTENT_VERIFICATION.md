@@ -36,7 +36,7 @@ This log records the sources for the walkthrough, missable items, Battlefield re
 
 ## 4. Bosses, Dark King 16-Bit Cure Overflow & Regional Versions
 - **17 Bosses** (8 Sub-Bosses, 4 Vile Four Crystal Fiends, 4 Doom Castle Counterparts: `Skullrus Rex`, `Stone Golem`, `Twinhead Wyvern`, `Zuh`, and 4-Form `Dark King` sharing a single **40,000 HP** pool).
-- **Jinn:** [Vorxu’s Mine encounter table](https://vorxu.com/final-fantasy-mystic-quest/bestiary#jinn) shows **6,000 HP**, **504 EXP**, and **Blind** as a counter. The guide labels the counter as reported. [RPG Guides](https://rpg-guides.co.uk/final-fantasy/ff-mystic-quest/bestiary) notes the older conflicting 440 EXP listing.
+- **Jinn (`FRAME_VERIFIED`):** Jinn individually has **6,000 HP** and **504 EXP** ([Vorxu’s Mine encounter table](https://vorxu.com/final-fantasy-mystic-quest/bestiary#jinn); [RPG Guides](https://rpg-guides.co.uk/final-fantasy/ff-mystic-quest/bestiary) notes the older conflicting 440 EXP listing), and always spawns with **2× Red Bone** (`315 EXP` each). US SNES victory-screen footage (`https://www.youtube.com/watch?v=rgd_fjHtra8&t=94s`, `01:34`) displays **`Acquired 1134 EXP.`** (`504 + 630`) for the combined encounter. Prolonged low-level US SNES combat (`https://www.youtube.com/watch?v=JvpLSpqS_Bc&t=46s` & `&t=159s`) shows **`Flame Pillar`** and **`Beam`** (inflicting **`Sleep`**, not `Blind`), with **no `Blind` counter** triggered across the multi-turn fight.
 - **Boss Fact Arbitrations (ROM-Verified):**
   - **Medusa HP = 6,500 HP:** Confirmed by SNES ROM enemy table (`EnemyIds.Medusa = 0x47`, row 71 in `TheAnsarya/ffmq-info/data/extracted/enemies/enemies.csv`: HP `6500`, EXP `170×3 = 510`, GP `5×3 = 15`) and Final Fantasy Wiki (`Medusa (Mystic Quest)`). Resolves legacy GameFAQs conflicts (`2,500` in PsychoPenguin/WalkerBoh; `5,000*` estimate in SayainPrince).
   - **Stone Golem (`$41`) vs. Ice Golem (`$4B`) Attack Tables:** Confirmed directly from SNES ROM Bank `$02:$C6FF` (`TheAnsarya/ffmq-info/data/extracted/enemy_attack_links/enemy_attack_links.csv` crossed with `wildham0/FFMQRando/FFMQRLib/EnumsEnemies.cs` & `EnemizerAttacks.cs` + Final Fantasy Wiki):
@@ -109,7 +109,7 @@ The US SNES boss table gives an HP value for each of the 17 bosses. Exit, Heal, 
 
 | Value or claim | Scope / edition | What is known and how the guide handles it |
 | --- | --- | --- |
-| Falls Basin re-entry after Snow Crab | SNES and Virtual Console | The [Water Crystal route](https://vorxu.com/final-fantasy-mystic-quest/walkthrough/water-crystal) confirms the upper exit leads toward Ice Pyramid as soon as Phoebe hands over the Jumbo Bomb. It does not establish a lockout right after Snow Crab. Take Heal before the fight or exit rather than relying on re-entry. |
+| Falls Basin re-entry after Snow Crab | SNES and Virtual Console | `NO_CLEAR_FOOTAGE_FOUND` — World Map footage after leaving Falls Basin (`https://www.youtube.com/watch?v=A5UlcbcFpNY&t=215s`, `03:35`) proceeds directly to Battlefield/Aquaria without testing re-entry. The [Water Crystal route](https://vorxu.com/final-fantasy-mystic-quest/walkthrough/water-crystal) confirms the upper exit leads toward Ice Pyramid right after Jumbo Bomb. Keep the safe missable warning: take Heal before fighting Snow Crab or exiting. |
 | Dark King Cure Overflow | SNES and Virtual Console | The caster's Magic and number of targets determine the heal. The boss's current HP determines whether the addition reaches 65,536 and wraps, and the result is limited to 40,000 HP. Where it deals damage, that damage equals 65,536 minus the heal. There is no universal `15,000+` or `30,000+` value. At full HP, Benjamin with 32 Magic deals 26,336 damage or with 37 Magic deals 23,536; Phoebe at 99 Magic leaves the boss at full HP. See the formula and sources in §4. |
 | Displayed Attack for swords, axes, and claws | SNES and Virtual Console | Base power is fixed; displayed Attack adds `floor((Strength + Speed) / 2)`, so it changes with stats and level. Bomb attack powers stay fixed, but the actual damage is not a fixed hit for every enemy. The guide distinguishes base power from damage. |
 | Damage estimates and number of hits | SNES and Virtual Console | Examples such as Behemoth taking around four or five hits, White dealing 1,300 or more to Medusa, and Mega Flare or Mega White dealing around 500–800 or more are gameplay estimates. Damage varies with stats, gear, or critical hits, as applicable. They are not fixed attack values. |
@@ -119,3 +119,13 @@ The US SNES boss table gives an HP value for each of the 17 bosses. Exit, Heal, 
 | Charm and Dragon Claw effects in the US manual | US SNES | The manual credits Charm with protection against Charm attacks and lists Doom for Dragon Claw. Neither is supported by the game data used for this guide. The Armory lists the actual protections and effects. |
 | Silence protection | SNES and Virtual Console | The Magic Ring and Cupid Locket list Silence protection, but Silence never applies because of a game bug. The guide explains why the listed protection does not help in combat. |
 | RetroAchievements missable count | US SNES Rev 1, set #909 | The linked set guide's synopsis lists 8 missables. This guide tracks 10 challenges for planning, including gear/spell collection and the Paper Tiger fight tactic, so 10 is the number of cards in this guide rather than a claim about the site's current labels. |
+
+---
+
+## YouTube Gameplay-Frame Verification (Wave E)
+
+| Item | Verdict | Verified On-Screen Value | YouTube URL & Timestamp | Edition Confirmed |
+|---|---|---|---|---|
+| `Jinn` battle EXP on victory screen | `FRAME_VERIFIED` | **`Acquired 1134 EXP.`** (Jinn `504` + 2× Red Bone `315 × 2 = 630`) | `https://www.youtube.com/watch?v=rgd_fjHtra8&t=94s` (`01:34`) | FFMQ SNES US |
+| `Jinn` moveset & `Blind` counter check | `FRAME_VERIFIED` (no `Blind` counter observed) | `Flame Pillar`, `Beam` (inflicts **`Sleep`**), physical attacks; no `Blind` counter across full prolonged fight | `https://www.youtube.com/watch?v=JvpLSpqS_Bc&t=46s` (`00:46`) & `&t=159s` (`02:39`) | FFMQ SNES US |
+| Falls Basin re-entry right after Snow Crab | `NO_CLEAR_FOOTAGE_FOUND` | Runners proceed directly to Battlefield/Aquaria without testing Falls Basin re-entry | `https://www.youtube.com/watch?v=A5UlcbcFpNY&t=215s` (`03:35`) | FFMQ SNES US |

@@ -582,13 +582,13 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     ],
     boss: {
       name: 'Jinn',
-      hp: '6,000 HP (+ 2× Red Bone)',
+      hp: '6,000 HP (+ 2× Red Bone · 1,134 EXP total)',
       partner: 'Reuben (Lv. 23)',
       weakness: 'None (resists Fire)',
-      statusThreats: 'Blind counter (reported), Hypno-sleep (Sleep), Flame Pillar (heavy Fire damage to both allies), Dragon Cut, Beam',
+      statusThreats: 'Flame Pillar (heavy Fire damage to both allies), Beam (Sleep), Hypno-sleep (Sleep), Dragon Cut',
       strategy: [
-        'Use Thunder, Blizzard, or Mega Grenades to beat the two Red Bones. Avoid Fire because Jinn resists it.',
-        'Use Thunder, Quake, the Battle Axe, or Reuben’s Morning Star against Jinn. Use Heal for Blind or Sleep, or switch to spells if your weapon strikes start missing. Reuben can use Life to clear status effects and restore an ally’s HP in battle.',
+        'Use Thunder, Blizzard, or Mega Grenades to beat the two Red Bones (315 EXP each; combined with Jinn’s 504 EXP, the victory screen awards 1,134 EXP total). Avoid Fire because Jinn resists it.',
+        'Use Thunder, Quake, the Battle Axe, or Reuben’s Morning Star against Jinn. Use Heal to clear Sleep from Beam and Cure to recover HP after Flame Pillar. Reuben can also use Life to clear status effects and restore an ally’s HP in battle.',
       ],
     },
     inlineEnemies: ['Jinn'],
