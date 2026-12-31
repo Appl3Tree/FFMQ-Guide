@@ -111,7 +111,7 @@ export const COMPANION_STINTS: CompanionStintEntry[] = [
     equipment: 'Bow of Grace · Steel Helm · Mystic Robe · Ether Shield · Magic Ring',
     spellsAndCharges: 'Cure, Heal, Life, Fire, Blizzard, Aero*, Thunder, White (White: 40 · Black: 20 · Wizard: 10)',
     tacticalNote:
-      'Endgame powerhouse (99 Magic, 40W/20B/10Wz charges). *Aero coding quirk: Phoebe’s 2nd stint only casts Aero on Auto when Wizard charges are spent. WARNING: Her 99-MAG Cure heals 79,400 HP (wraps to 53,864 > 40,000), so NEVER cast Cure with Phoebe at full HP on [[SPOILER:the Final Boss|Dark King]]!',
+      'Endgame powerhouse (99 Magic, 40W/20B/10Wz charges). *Aero coding quirk: Phoebe’s 2nd stint only casts Aero on Auto when Wizard charges are spent. WARNING: Her 99-MAG Cure heals 79,200 HP (floor(1.5×99)=148 → 198%; wraps to 53,664 > 40,000), so NEVER cast Cure with Phoebe at full HP on [[SPOILER:the Final Boss|Dark King]]!',
   },
 ];
 

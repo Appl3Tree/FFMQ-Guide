@@ -139,7 +139,7 @@ export const ARMORS: ArmorEntry[] = [
     def: 15,
     statBonuses: 'Evade +11',
     protections: 'Water, Wind, Thunder, Poison, Sleep (Wind & Thunder share one ROM bitmask)',
-    location: 'Mac’s Ship B1F — red chest near Captain Mac (not Ice Pyramid B1F).',
+    location: 'Mac’s Ship B1F cabin — via mast barrel, rigging climb, enclosed NW hatch & B2F/B1F left-fork route; open BEFORE talking to Captain Mac (not Ice Pyramid B1F).',
   },
   {
     id: 'arm-steel-helm',

@@ -32,8 +32,8 @@ export function DarkKingOverflowSchematic({ spoilerSafe }: DarkKingOverflowSchem
           <text x="32" y="40" className="svg-title" fontSize="11.2">
             {bossName} 16-BIT CURE OVERFLOW (40,000 MAX HP)
           </text>
-          <text x="32" y="66" className="svg-label" fontSize="10.6" fontFamily="JetBrains Mono, monospace" fontWeight="700">
-            Heal = (50 + 1.5 × MAG)% × 40,000 ÷ Targets
+          <text x="32" y="66" className="svg-label" fontSize="10.4" fontFamily="JetBrains Mono, monospace" fontWeight="700">
+            Heal = (50 + floor(1.5 × MAG))% × 40,000 ÷ Targets
           </text>
           <text x="32" y="90" fill="var(--accent-earth)" fontSize="10.6" fontFamily="JetBrains Mono, monospace" fontWeight="700">
             Benjamin (32 MAG): +39,200 HP → 79,200 mod 65,536
@@ -45,7 +45,7 @@ export function DarkKingOverflowSchematic({ spoilerSafe }: DarkKingOverflowSchem
             TRAP: If HP + Heal &lt; 65,536 → Clamps to 40,000 FULL HEAL!
           </text>
           <text x="32" y="164" className="svg-sub" fontSize="10.1">
-            Phoebe (99 MAG): +79,400 → 53,864 &gt; 40,000 → clamps to full heal.
+            Phoebe (99 MAG): +79,200 → 53,664 &gt; 40,000 → clamps to full heal.
           </text>
 
           <rect x="488" y="14" width="456" height="174" rx="12" className="svg-node-bg" strokeWidth="1.4" />

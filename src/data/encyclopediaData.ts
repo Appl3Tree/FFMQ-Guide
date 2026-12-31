@@ -75,9 +75,10 @@ export const BESTIARY_ENTRIES: BossBestiaryEntry[] = [
     expAndGp: '246 EXP · 0 GP',
     weakness: 'Fire (Fire / Flare)',
     immunities: 'Water, Earth, Poison, Confusion, Sleep, Paralysis, Petrify, Doom',
-    statusThreats: 'Hypno-sleep (Sleep); remains invisible if Magic Mirror skipped',
+    statusThreats:
+      'Axe Bomber, Hypno-sleep (Sleep), Ice Block, Mega Punch, Snowstorm (party Water AoE that also heals Ice Golem), Stomp Stomp; remains invisible if Magic Mirror skipped',
     tactics:
-      'Partnered with Phoebe (Lv. 15). Melt Ice Golem with repeated Fire casts from both characters, followed by Jumbo Bombs and Knight Sword strikes. Visually shrinks as HP drops.',
+      'Partnered with Phoebe (Lv. 15). Melt Ice Golem with repeated Fire casts from both characters (Thunder also deals full neutral damage), followed by Jumbo Bombs and Knight Sword strikes. Cure Hypno-sleep promptly with Heal; visually melts as HP drops.',
   },
   {
     id: 'boss-07',
@@ -88,22 +89,22 @@ export const BESTIARY_ENTRIES: BossBestiaryEntry[] = [
     expAndGp: '504 EXP · 15 GP',
     weakness: 'None',
     immunities: 'Fire, Silence, Sleep, Paralysis, Petrify, Doom',
-    statusThreats: 'Hypno-sleep (Sleep); counters physical strikes with Blind',
+    statusThreats: 'Hypno-sleep (Sleep), Flame Pillar (heavy party Fire AoE), Dragon Cut, Beam, Fire',
     tactics:
-      'Partnered with Reuben (Lv. 23). Wipe the Red Bones with Mega Grenades, Thunder, or Blizzard while skipping Fire. Lean on Battle Axe and Morning Star, clearing Blind/Sleep with Heal or Refreshers.',
+      'Partnered with Reuben (Lv. 23). Wipe the two Red Bones first with Thunder, Blizzard, or Mega Grenades while avoiding Fire (Jinn resists Fire). Hammer Jinn with Thunder, Quake, Battle Axe, and Morning Star, using Heal or Reuben’s Life spell for Hypno-sleep and Flame Pillar recovery.',
   },
   {
     id: 'boss-08',
     name: 'Medusa',
     category: 'Sub-Boss',
-    location: 'Volcano Summit (+ Werewolves)',
+    location: 'Volcano Summit (+ 2× Werewolf)',
     hp: '6,500 HP',
     expAndGp: '510 EXP · 15 GP',
     weakness: 'None',
     immunities: 'Air, Water, Silence, Poison, Sleep, Paralysis, Petrify, Doom',
-    statusThreats: 'Screech Voice (Confusion), Para-Snake (Paralysis), Stone Gaze (Petrify), Poison Snake',
+    statusThreats: 'Screech Voice (Confusion), Para-Snake (Paralysis), Stone Gaze (Petrify), Poison Snake, Snake Head (multi-hit)',
     tactics:
-      'Partnered with Reuben (Lv. 23). Avoid Blizzard and Thunder (resists Air and Water) — blast the Werewolves with White or Mega Grenades. Keep Venus Shield equipped for Paralyze immunity and use Reuben’s Life spell for emergency full-HP/status resets.',
+      'ROM & Final Fantasy Wiki verified 6,500 HP (legacy FAQs erroneously estimate 2,500–5,000 HP). Partnered with Reuben (Lv. 23). Avoid Blizzard and Thunder (resists Air and Water) — blast the Werewolves and Medusa with White or Mega Grenades. Keep Venus Shield equipped for Paralyze immunity and use Reuben’s Life spell for emergency full-HP/status resets.',
   },
   {
     id: 'boss-09',
@@ -179,11 +180,12 @@ export const BESTIARY_ENTRIES: BossBestiaryEntry[] = [
     location: '[[SPOILER:Upper Focus Tower|Doom Castle]] 4F (Ice Floor · + 2× Cerberus)',
     hp: '10,000 HP',
     expAndGp: '762 EXP · 0 GP',
-    weakness: 'None',
+    weakness: 'None (vulnerable to Exit)',
     immunities: 'Fire, Earth, Poison, Sleep, Paralysis, Petrify, Doom',
-    statusThreats: 'Corrode Gas (Doom/Fatal), Stare (Confusion), Hypno-sleep; Cerberuses counter physical attacks with Doom!',
+    statusThreats:
+      'Corrode Gas (Doom/Fatal), Stare (Confusion), Stone Block, Thunder (does not share Ice Golem’s Hypno-sleep or Snowstorm). Escort Cerberuses use Doom Gaze (Fatal) and Stone Gaze, and counter physical hits with Petri-touch (Petrify).',
     tactics:
-      'Partnered with Phoebe (Lv. 34). NEVER melee the two Cerberuses first — sweep them with Blizzard, White, or Aero to avoid Doom counters. Then focus White, Aero, Excalibur, and Bow of Grace on [[SPOILER:the Ice Trial Counterpart|Stone Golem]] (avoid Fire/Meteor).',
+      'Partnered with Phoebe (Lv. 34). Clear both Cerberuses immediately with White (or Fire/Flare, which Cerberus is weak to while [[SPOILER:the Ice Trial Counterpart|Stone Golem]] resists Fire/Earth) instead of trading melee blows into Petri-touch counters. Focus White, Aero, Excalibur, and Bow of Grace on [[SPOILER:the Ice Trial Counterpart|Stone Golem]], keep Life ready for Corrode Gas / Doom Gaze, or cast Exit to banish it outright (0 EXP/GP).',
   },
   {
     id: 'boss-15',
@@ -195,9 +197,9 @@ export const BESTIARY_ENTRIES: BossBestiaryEntry[] = [
     expAndGp: '600 EXP · 0 GP',
     weakness: 'Air, Water (Aero, Blizzard, Thunder)',
     immunities: 'Fire, Poison, Confusion, Sleep, Paralysis, Petrify, Doom',
-    statusThreats: 'Stone Gas (Petrify), Para-Breath (Paralysis), Poisonbreath (Poison)',
+    statusThreats: 'Para-Breath (Paralysis), Poisonbreath (Poison), Fire Breath, Thunder, Tornado (escort Stheno threatens Stone Gaze [Petrify])',
     tactics:
-      'Partnered with Phoebe (Lv. 34). Dual-elemental Thunder (Air+Water), Aero, and Blizzard shred [[SPOILER:the Fire Trial Counterpart|Twinhead Wyvern]] and its escorts rapidly while Aegis Shield + Gaia’s Armor neutralize Stone Gas, Para-Breath, and Poisonbreath.',
+      'Partnered with Phoebe (Lv. 34). Clear Iflyte (Ice-weak) and Stheno (Earth-weak; Stone Gaze) on Turn 1 with White + Aero/Blizzard, then hammer [[SPOILER:the Fire Trial Counterpart|Twinhead Wyvern]] with Aero, Blizzard, Thunder, and White while skipping Fire/Flare. Aegis Shield + Gaia’s Armor neutralize Para-Breath, Poisonbreath, and Stheno’s Stone Gaze.',
   },
   {
     id: 'boss-16',
@@ -209,9 +211,9 @@ export const BESTIARY_ENTRIES: BossBestiaryEntry[] = [
     expAndGp: '750 EXP · 0 GP',
     weakness: 'Projectile (Arrows/Shuriken), Air (Aero / Thunder)',
     immunities: 'Earth, Blind, Poison, Confusion, Sleep, Paralysis, Petrify, Doom',
-    statusThreats: 'Doom Dance (instant Fatal), PsychShield (reflects Black & Wizard magic)',
+    statusThreats: 'Doom Dance (instant Fatal), Hurricane, Sky Attack, Piledriver, PsychShield (reflects/counters magic)',
     tactics:
-      'Partnered with Phoebe (Lv. 34). Blast Chimera, Thanatos, and [[SPOILER:the Wind Trial Counterpart|Zuh]] with Aero/Thunder early, then stop casting offensive spells during PsychShield — Phoebe’s Bow of Grace exploits Projectile weakness straight through PsychShield while Benjamin swings Excalibur!',
+      'Partnered with Phoebe (Lv. 34). Open with Aero/Thunder (or Exit on Chimera + Thunder/Blizzard on Thanatos) to clear both escorts quickly. When PsychShield activates (typically after 4 turns), STOP casting offensive spells — let Phoebe fire Bow of Grace arrows (exploits Projectile weakness) or heal/Seed while Benjamin swings Excalibur, reviving Doom Dance victims immediately with Life.',
   },
   {
     id: 'boss-17',
@@ -224,9 +226,9 @@ export const BESTIARY_ENTRIES: BossBestiaryEntry[] = [
     weakness: 'None (non-undead; 16-bit Cure Overflow glitch only)',
     immunities: 'Air, Water, Earth, Silence, Blind, Poison, Confusion, Sleep, Paralysis, Petrify, Doom',
     statusThreats:
-      'Form 1: Dark Cane (100% crit), Para-Stare (Paralysis). Form 2: Cure Arrow (+1,000 HP), elemental swords. Forms 3–4: Golden Web (Petrify), Silver Web (Confusion+Poison), Lazer, Mega Flare, Mega White.',
+      'Form 1: Dark Cane (100% crit), Iron Nail (DEF down), Spark (MAG down), Para-Stare (Paralysis). Form 2: Cure Arrow (drains HP & heals boss), Fire/Ice/Mirror/Dark Swords, Quake Axe. Forms 3–4: Golden Web (Petrify), Silver Web (Confusion + Poison), Spider Kids, Lazer, Mega Flare, Mega White.',
     tactics:
-      'All 4 forms share ONE 40,000 HP pool (Lv. 40, DEF 120, MDEF 160, MAG 75, SPD 86). Gaia’s Armor + Apollo Helm + Aegis Shield + Cupid Locket make Benjamin immune to every status web. Legit kill: spam Flare, White, Excalibur, and Bow of Grace (never Aero/Blizzard/Meteor). Exploit kill: have Benjamin cast Cure at high HP for 16-bit mod 65,536 overflow damage (never use Phoebe’s Cure at full HP, and stop once HP drops low!).',
+      'All 4 forms share ONE 40,000 HP pool (Lv. 40, DEF 120, MDEF 160, MAG 75, SPD 86). Gaia’s Armor + Apollo Helm + Aegis Shield + Cupid Locket make Benjamin immune to every status web. Staged legit kill: burn Flare (Benjamin) + White (Phoebe — she has White/Bow of Grace, not Flare) in Form 1; keep pressure up through Form 2’s Cure Arrow self-heals; pivot Phoebe to Cure/Life/Seed support in Forms 3–4 against Golden/Silver Web, Mega Flare, and Mega White (never cast Aero/Blizzard/Meteor). Exploit kill: have Benjamin cast Cure at high HP for ROM-verified 16-bit mod 65,536 overflow damage (never use Phoebe’s Cure at full HP, and stop once HP drops low!).',
   },
 ];
 
@@ -237,17 +239,17 @@ export const DARK_KING_OVERFLOW_GUIDE: {
   lifeSpellCorrection: string;
 } = {
   formula:
-    'Heal = (50 + 1.5 × Magic)% × 40,000 ÷ Targets   |   NewHP = (CurrentHP + Heal) mod 65,536',
+    'Heal = (50 + floor(1.5 × Magic))% × 40,000 ÷ Targets   |   NewHP = (CurrentHP + Heal) mod 65,536',
   steps: [
     '16-Bit Unsigned Storage: Enemy current HP is stored as a 16-bit unsigned integer (0–65,535, wrapping modulo 65,536). Because [[SPOILER:the Final Boss|Dark King]] has a single 40,000 HP pool, a large enough Cure heal pushes CurrentHP + Heal past 65,535.',
-    'Verified Benjamin Example (32 Magic): Cure heals (50 + 1.5 × 32)% = 98% of 40,000 = 39,200 HP. At full HP: 40,000 + 39,200 = 79,200 ≡ 13,664 (mod 65,536). Since 13,664 < 40,000, the game accepts it and deals 26,336 white damage in a single cast!',
-    'Minimum Threshold at Full HP: Any Benjamin with >= 10 Magic heals at least 26,000 HP (40,000 + 26,000 = 66,000 ≡ 464 HP — nearly a one-shot!).',
-    'Low-HP Full-Heal Trap: Once remaining HP falls below (65,536 − Heal), CurrentHP + Heal stays under 65,536 and does NOT wrap — the game clamps the total to 40,000 and heals [[SPOILER:the Final Boss|Dark King]] straight back to full! Stop casting Cure once HP is low and finish with Excalibur, Flare, and White.',
+    'Why Exact Damage Varies (Not a Fixed "30,000"): Legacy walkthroughs note Cure overflow qualitatively and quote rough 15,000–30,000 figures, whereas actual damage depends directly on Benjamin’s Magic stat under the 16-bit wrap formula (corroborated across TAS/speedrun analyses and SNES captures).',
+    'Verified Benjamin Examples: At 32 Magic, Cure heals (50 + floor(1.5 × 32))% = 98% × 40,000 = 39,200 HP → 40,000 + 39,200 = 79,200 ≡ 13,664 (mod 65,536), dealing 26,336 white damage in one cast (at 37 Magic, 105% = 42,000 → 23,536 damage). Minimum full-HP overflow threshold is 10 Magic (26,000 heal → 66,000 ≡ 464 HP).',
+    'Low-HP Full-Heal Trap: Once remaining HP falls below (65,536 − Heal), CurrentHP + Heal stays under 65,536 and does not wrap — the game clamps any total above 40,000 straight back to 40,000 (full heal). Stop casting Cure once HP is low and finish with Excalibur, Flare, and White.',
   ],
   phoebeNote:
-    'Phoebe joins at Lv. 34 with 99 Magic, so her Cure heals 198.5% × 40,000 = 79,400 HP. At full HP: 40,000 + 79,400 = 119,400 ≡ 53,864 (mod 65,536) — because 53,864 > 40,000, it clamps to 40,000 (full heal, 0 damage)! Speedrunners exploit Phoebe’s +13,864 net wrap (79,400 mod 65,536) at low HP to bump [[SPOILER:the Final Boss|Dark King]] back up into Benjamin’s lethal overflow range.',
+    'Phoebe joins at Lv. 34 with 99 Magic. With integer truncation floor(1.5 × 99) = 148, her Cure heals 198% × 40,000 = 79,200 HP. At full HP: 40,000 + 79,200 = 119,200 ≡ 53,664 (mod 65,536) — because 53,664 > 40,000, it clamps to 40,000 (full heal, 0 damage). Speedrunners exploit Phoebe’s +13,664 net wrap (79,200 mod 65,536) at low HP to bump [[SPOILER:the Final Boss|Dark King]] back up into Benjamin’s lethal overflow range.',
   lifeSpellCorrection:
-    'Common Myth Debunked: [[SPOILER:the Final Boss|Dark King]] is NOT undead (no Zombie bit) and is immune to Doom/Fatal — casting Life does absolutely nothing in US, JP, or PAL editions and never triggers the Cure overflow.',
+    'Common Myth Debunked: [[SPOILER:the Final Boss|Dark King]] is NOT undead (no Zombie bit) and is immune to Doom/Fatal — casting Life does nothing in US, JP, or PAL editions and never triggers the Cure overflow.',
 };
 
 export const VERSION_DIFFS: VersionDiffEntry[] = [
