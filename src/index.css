@@ -1,0 +1,324 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================================================
+   FINAL FANTASY MYSTIC QUEST — 16-BIT SNES CRYSTAL ATLAS & FOCUS TOWER THEME
+   Dark: Focus Tower Indigo-Slate, Crystal Gold & Elemental Prism Accents
+   Light: SNES Atlas Vellum, Focus Cobalt, Foresta Pine & Fireburg Ochre
+   ============================================================================ */
+
+:root {
+  color-scheme: light;
+  --surface-canvas: #f8f6ef;
+  --surface-card: #ffffff;
+  --surface-elevated: #eeeadd;
+  --surface-topbar: #f8f6ef;
+  --surface-hero: radial-gradient(circle at 12% 20%, rgba(29, 78, 216, 0.1), transparent 52%),
+    radial-gradient(circle at 88% 82%, rgba(146, 64, 14, 0.11), transparent 52%),
+    #ffffff;
+
+  --ink-primary: #111827;
+  --ink-secondary: #2c374c;
+  --ink-muted: #475569;
+
+  --border-subtle: #d5cfbe;
+  --border-strong: #b4aa91;
+
+  --accent-crystal: #1d4ed8;
+  --accent-crystal-soft: rgba(29, 78, 216, 0.09);
+  --accent-crystal-border: rgba(29, 78, 216, 0.36);
+
+  --accent-earth: #065f46;
+  --accent-earth-soft: rgba(6, 95, 70, 0.1);
+  --accent-earth-border: rgba(6, 95, 70, 0.36);
+
+  --accent-fire: #92400e;
+  --accent-fire-soft: rgba(146, 64, 14, 0.1);
+  --accent-fire-border: rgba(146, 64, 14, 0.36);
+
+  --accent-wind: #6b21a8;
+  --accent-wind-soft: rgba(107, 33, 168, 0.09);
+  --accent-wind-border: rgba(107, 33, 168, 0.35);
+
+  --accent-danger: #9f1239;
+  --accent-danger-soft: rgba(159, 18, 57, 0.1);
+  --accent-danger-border: rgba(159, 18, 57, 0.36);
+
+  --btn-primary-bg: linear-gradient(135deg, #1d4ed8, #1e40af);
+  --btn-primary-text: #ffffff;
+  --tab-active-bg: linear-gradient(135deg, #1d4ed8, #1e40af);
+  --tab-active-text: #ffffff;
+
+  --svg-node-bg: #f3efe2;
+  --svg-node-stroke: #a69c82;
+  --svg-title: #92400e;
+  --svg-label: #111827;
+  --svg-sub: #334155;
+}
+
+.dark {
+  color-scheme: dark;
+  --surface-canvas: #0d1221;
+  --surface-card: #151c31;
+  --surface-elevated: #1d2642;
+  --surface-topbar: #0d1221;
+  --surface-hero: radial-gradient(circle at 14% 20%, rgba(56, 189, 248, 0.15), transparent 52%),
+    radial-gradient(circle at 86% 80%, rgba(245, 158, 11, 0.13), transparent 52%),
+    #151c31;
+
+  --ink-primary: #f1f5f9;
+  --ink-secondary: #cbd5e1;
+  --ink-muted: #94a3b8;
+
+  --border-subtle: #283558;
+  --border-strong: #3b4f7d;
+
+  --accent-crystal: #38bdf8;
+  --accent-crystal-soft: rgba(56, 189, 248, 0.14);
+  --accent-crystal-border: rgba(56, 189, 248, 0.44);
+
+  --accent-earth: #34d399;
+  --accent-earth-soft: rgba(52, 211, 153, 0.13);
+  --accent-earth-border: rgba(52, 211, 153, 0.42);
+
+  --accent-fire: #f59e0b;
+  --accent-fire-soft: rgba(245, 158, 11, 0.13);
+  --accent-fire-border: rgba(245, 158, 11, 0.42);
+
+  --accent-wind: #c084fc;
+  --accent-wind-soft: rgba(192, 132, 252, 0.14);
+  --accent-wind-border: rgba(192, 132, 252, 0.44);
+
+  --accent-danger: #fb7185;
+  --accent-danger-soft: rgba(251, 113, 133, 0.14);
+  --accent-danger-border: rgba(251, 113, 133, 0.44);
+
+  --btn-primary-bg: linear-gradient(135deg, #0369a1, #075985);
+  --btn-primary-text: #ffffff;
+  --tab-active-bg: linear-gradient(135deg, #0369a1, #075985);
+  --tab-active-text: #ffffff;
+
+  --svg-node-bg: #11182c;
+  --svg-node-stroke: #3b4f7d;
+  --svg-title: #f59e0b;
+  --svg-label: #f1f5f9;
+  --svg-sub: #cbd5e1;
+}
+
+@layer base {
+  html {
+    background-color: var(--surface-canvas);
+    color: var(--ink-primary);
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--surface-canvas);
+    color: var(--ink-primary);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent-fire);
+    outline-offset: 2px;
+  }
+}
+
+.font-display {
+  font-family: 'Cinzel', Georgia, serif;
+}
+
+.font-mono {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+.ffmq-topbar {
+  background-color: var(--surface-topbar);
+}
+
+.ffmq-card {
+  background-color: var(--surface-card);
+  border: 1px solid var(--border-subtle);
+}
+
+.ffmq-hero {
+  background: var(--surface-hero);
+  border: 1px solid var(--border-strong);
+}
+
+.ffmq-skip-link {
+  background: #1d4ed8;
+  color: #ffffff;
+}
+
+.ffmq-input {
+  background-color: var(--surface-elevated);
+  border: 1px solid var(--border-subtle);
+  color: var(--ink-primary);
+}
+.ffmq-input::placeholder {
+  color: var(--ink-muted);
+}
+
+.btn-primary {
+  background: var(--btn-primary-bg);
+  color: var(--btn-primary-text);
+  border: 1px solid var(--accent-crystal-border);
+}
+.btn-primary:hover {
+  filter: brightness(1.08);
+}
+
+.btn-secondary {
+  background-color: var(--surface-elevated);
+  color: var(--ink-primary);
+  border: 1px solid var(--border-subtle);
+}
+.btn-secondary:hover {
+  border-color: var(--accent-fire);
+}
+
+.btn-ghost {
+  background: transparent;
+  color: var(--ink-secondary);
+  border: 1px solid transparent;
+}
+.btn-ghost:hover {
+  background-color: var(--surface-elevated);
+  color: var(--ink-primary);
+}
+
+.tab-pill-active {
+  background: var(--tab-active-bg);
+  color: var(--tab-active-text);
+  border: 1px solid var(--accent-crystal-border);
+}
+
+.ffmq-badge-crystal {
+  background-color: var(--accent-crystal-soft);
+  border: 1px solid var(--accent-crystal-border);
+  color: var(--accent-crystal);
+}
+
+.ffmq-badge-earth {
+  background-color: var(--accent-earth-soft);
+  border: 1px solid var(--accent-earth-border);
+  color: var(--accent-earth);
+}
+
+.ffmq-badge-fire {
+  background-color: var(--accent-fire-soft);
+  border: 1px solid var(--accent-fire-border);
+  color: var(--accent-fire);
+}
+
+.ffmq-badge-wind {
+  background-color: var(--accent-wind-soft);
+  border: 1px solid var(--accent-wind-border);
+  color: var(--accent-wind);
+}
+
+.ffmq-badge-danger {
+  background-color: var(--accent-danger-soft);
+  border: 1px solid var(--accent-danger-border);
+  color: var(--accent-danger);
+}
+
+.ffmq-callout-crystal {
+  background-color: var(--accent-crystal-soft);
+  border: 1px solid var(--accent-crystal-border);
+}
+
+.ffmq-callout-earth {
+  background-color: var(--accent-earth-soft);
+  border: 1px solid var(--accent-earth-border);
+}
+
+.ffmq-callout-fire {
+  background-color: var(--accent-fire-soft);
+  border: 1px solid var(--accent-fire-border);
+}
+
+.ffmq-callout-wind {
+  background-color: var(--accent-wind-soft);
+  border: 1px solid var(--accent-wind-border);
+}
+
+.ffmq-callout-danger {
+  background-color: var(--accent-danger-soft);
+  border: 1px solid var(--accent-danger-border);
+}
+
+.ffmq-btn-danger-soft {
+  background-color: var(--accent-danger-soft);
+  border: 1px solid var(--accent-danger-border);
+  color: var(--accent-danger);
+}
+.ffmq-btn-danger-soft:hover {
+  filter: brightness(1.06);
+}
+
+.ffmq-btn-danger-solid {
+  background-color: #9f1239;
+  color: #ffffff;
+  border: 1px solid #be123c;
+}
+.ffmq-btn-danger-solid:hover {
+  background-color: #be123c;
+}
+
+.modal-backdrop {
+  background-color: rgba(6, 10, 22, 0.78);
+  backdrop-filter: blur(4px);
+}
+
+.ffmq-progress {
+  appearance: none;
+  border-radius: 9999px;
+  overflow: hidden;
+  background-color: var(--surface-elevated);
+}
+.ffmq-progress::-webkit-progress-bar {
+  background-color: var(--surface-elevated);
+  border-radius: 9999px;
+}
+.ffmq-progress::-webkit-progress-value {
+  background: linear-gradient(90deg, var(--accent-crystal), var(--accent-fire));
+  border-radius: 9999px;
+}
+.ffmq-progress::-moz-progress-bar {
+  background: linear-gradient(90deg, var(--accent-crystal), var(--accent-fire));
+  border-radius: 9999px;
+}
+
+.svg-node-bg {
+  fill: var(--svg-node-bg);
+  stroke: var(--svg-node-stroke);
+}
+.svg-title {
+  fill: var(--svg-title);
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+.svg-label {
+  fill: var(--svg-label);
+  font-family: 'Inter', system-ui, sans-serif;
+}
+.svg-sub {
+  fill: var(--svg-sub);
+  font-family: 'Inter', system-ui, sans-serif;
+}
+.svg-crystal-stroke {
+  stroke: var(--accent-crystal);
+}
+.svg-fire-stroke {
+  stroke: var(--accent-fire);
+}
+.svg-interactive-node:hover .svg-node-bg {
+  stroke: var(--accent-fire);
+  stroke-width: 2;
+}
