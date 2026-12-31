@@ -31,7 +31,7 @@ const AchievementsView = lazy(() =>
 function ViewFallback() {
   return (
     <div className="ffmq-card rounded-2xl p-8 text-center text-sm text-[var(--ink-secondary)]">
-      Loading Crystal Atlas module…
+      Loading section…
     </div>
   );
 }
@@ -117,12 +117,12 @@ export function App() {
   );
 
   const syncLabel = !firebaseEnabled
-    ? 'Local'
+    ? 'Saved Locally'
     : user
       ? syncStatus === 'syncing'
         ? 'Syncing…'
         : syncStatus === 'conflict'
-          ? 'Conflict'
+          ? 'Choose Save'
           : syncStatus === 'error'
             ? 'Sync Error'
             : 'Synced'

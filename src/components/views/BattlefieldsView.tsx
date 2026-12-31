@@ -40,13 +40,14 @@ export function BattlefieldsView({
     <div className="space-y-5">
       <div className="ffmq-card rounded-2xl p-5">
         <p className="text-[11px] font-semibold uppercase tracking-widest text-[var(--accent-earth)]">
-          All 20 World-Map Battlefields (10 Waves Each · ROM-Verified Rewards)
+          All 20 World-Map Battlefields (10 Waves Each)
         </p>
         <h1 className="font-display text-xl font-bold text-[var(--ink-primary)]">
-          Battlefields Tracker ({doneCount}/20 — 5 Unique Items/Spells, 10 EXP, 5 GP)
+          Battlefields Tracker ({doneCount}/20)
         </h1>
         <p className="mt-1 text-xs text-[var(--ink-secondary)]">
-          Progress saves between exits; once all 10 waves are cleared, that Battlefield closes
+          5 unique item/spell rewards, 10 EXP rewards, and 5 GP rewards. Your remaining wave count
+          saves if you leave to heal; once all 10 waves are cleared, that Battlefield closes
           permanently. Unique rewards are <strong>#2 Charm</strong>, <strong>#6 Magic Ring</strong>,{' '}
           <strong>#10 Exit</strong>, <strong>#13 Gemini Crest</strong>, and <strong>#16 Thunder</strong>.
         </p>

@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
+import { NAV_TABS } from '../../data/guideMeta';
 import {
   CORE_SEARCH_DOCS,
   loadExtendedSearchDocs,
@@ -7,6 +8,10 @@ import {
   type SearchDoc,
 } from '../../data/searchIndex';
 import type { EditionMode, NavTabId } from '../../types/guide';
+
+const TAB_LABELS: Record<NavTabId, string> = Object.fromEntries(
+  NAV_TABS.map((t) => [t.id, t.shortLabel]),
+) as Record<NavTabId, string>;
 
 interface CommandPaletteProps {
   open: boolean;
@@ -168,7 +173,7 @@ export function CommandPalette({
               setQuery(e.target.value);
               setActiveIndex(0);
             }}
-            placeholder="Search Steel Shield, Heal, Battlefield 13, Dragon Claw, Pazuzu, Cure Overflow…"
+            placeholder="Search items, spells, enemies, and places…"
             aria-label="Search Mystic Quest guide"
             className="w-full rounded-lg bg-transparent px-1 py-0.5 text-sm text-[var(--ink-primary)] placeholder:text-[var(--ink-muted)]"
           />
@@ -186,7 +191,7 @@ export function CommandPalette({
           {results.length === 0 && (
             <p role="status" aria-live="polite" className="px-4 py-8 text-center text-sm text-[var(--ink-muted)]">
               No matches for &ldquo;{query}&rdquo;. Try &ldquo;Steel Shield&rdquo;, &ldquo;Falls Basin&rdquo;,
-              &ldquo;Gemini Crest&rdquo;, &ldquo;Excalibur&rdquo;, or &ldquo;Cure Overflow&rdquo;.
+              or &ldquo;Battlefield 2&rdquo;.
             </p>
           )}
           <ul
@@ -226,7 +231,7 @@ export function CommandPalette({
                     </p>
                   </div>
                   <span className="shrink-0 rounded-md border border-[var(--border-subtle)] bg-[var(--surface-elevated)] px-2 py-0.5 font-mono text-[10px] font-semibold uppercase text-[var(--accent-fire)]">
-                    {doc.tab}
+                    {TAB_LABELS[doc.tab]}
                   </span>
                 </li>
               );
@@ -238,7 +243,7 @@ export function CommandPalette({
           <span>
             {loadingExt
               ? 'Loading Battlefields, Gear, Spells & Bosses…'
-              : `${allDocs.length} indexed entries`}
+              : `${allDocs.length} guide entries`}
           </span>
           <span className="font-mono">↑↓ navigate · Enter open</span>
         </div>

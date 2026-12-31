@@ -53,7 +53,7 @@ export function ArmorySpellsView({
           Benjamin’s Complete SNES Arsenal (12 Weapons · 12 Defensive Pieces · 12 Spells)
         </p>
         <h1 className="font-display text-xl font-bold text-[var(--ink-primary)]">
-          Armory, Field Tools &amp; 12 Spell Seals ({editionMode === 'snes-us' ? 'US SNES' : 'JP / PAL'})
+          Armory, Field Tools &amp; 12 Spells ({editionMode === 'snes-us' ? 'US SNES' : 'JP / PAL'})
         </h1>
 
         <div className="mt-3 flex flex-wrap gap-2">
@@ -220,7 +220,7 @@ export function ArmorySpellsView({
 
       <section id="gear-mechanics-notes" className="ffmq-callout-crystal rounded-2xl p-4 text-xs">
         <h2 className="font-display text-base font-bold text-[var(--ink-primary)]">
-          Verified ROM Mechanics, Bugs &amp; Chest Rules
+          Key Gear Mechanics, Game Quirks &amp; Chest Rules
         </h2>
         <ul className="mt-2 list-disc space-y-1 pl-4 text-[var(--ink-secondary)]">
           {GEAR_MECHANICS_NOTES.map((line, i) => (

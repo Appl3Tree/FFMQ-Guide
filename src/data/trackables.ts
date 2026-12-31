@@ -129,17 +129,17 @@ const KEY_ITEM_TRACKABLES: TrackableItem[] = KEY_ITEMS.map((item) => ({
 }));
 
 const RA_CHALLENGE_TRACKABLES: TrackableItem[] = [
-  { id: 'ra-01', label: 'RA: No Grinding Allowed! (10 pts)', category: 'ra-challenge', regionId: 'foresta', missable: true, tab: 'achievements', stopId: 'ra-01' },
-  { id: 'ra-02', label: 'RA: Bone Collector (10 pts)', category: 'ra-challenge', regionId: 'foresta', missable: true, tab: 'achievements', stopId: 'ra-02' },
-  { id: 'ra-03', label: 'RA: Never Saw It Coming (10 pts)', category: 'ra-challenge', regionId: 'aquaria', missable: true, tab: 'achievements', stopId: 'ra-03' },
-  { id: 'ra-04', label: 'RA: Speak No Evil (10 pts)', category: 'ra-challenge', regionId: 'fireburg', missable: true, tab: 'achievements', stopId: 'ra-04' },
-  { id: 'ra-05', label: 'RA: Death Unbecomes Us (10 pts)', category: 'ra-challenge', regionId: 'windia', missable: true, tab: 'achievements', stopId: 'ra-05' },
-  { id: 'ra-06', label: 'RA: Duck and Cover (5 pts)', category: 'ra-challenge', regionId: 'foresta', missable: true, tab: 'achievements', stopId: 'ra-06' },
-  { id: 'ra-07', label: 'RA: The Bright Side (10 pts)', category: 'ra-challenge', regionId: 'aquaria', missable: true, tab: 'achievements', stopId: 'ra-07' },
+  { id: 'ra-01', label: 'Achievement: No Grinding Allowed! (10 pts)', category: 'ra-challenge', regionId: 'foresta', missable: true, tab: 'achievements', stopId: 'ra-01' },
+  { id: 'ra-02', label: 'Achievement: Bone Collector (10 pts)', category: 'ra-challenge', regionId: 'foresta', missable: true, tab: 'achievements', stopId: 'ra-02' },
+  { id: 'ra-03', label: 'Achievement: Never Saw It Coming (10 pts)', category: 'ra-challenge', regionId: 'aquaria', missable: true, tab: 'achievements', stopId: 'ra-03' },
+  { id: 'ra-04', label: 'Achievement: Speak No Evil (10 pts)', category: 'ra-challenge', regionId: 'fireburg', missable: true, tab: 'achievements', stopId: 'ra-04' },
+  { id: 'ra-05', label: 'Achievement: Death Unbecomes Us (10 pts)', category: 'ra-challenge', regionId: 'windia', missable: true, tab: 'achievements', stopId: 'ra-05' },
+  { id: 'ra-06', label: 'Achievement: Duck and Cover (5 pts)', category: 'ra-challenge', regionId: 'foresta', missable: true, tab: 'achievements', stopId: 'ra-06' },
+  { id: 'ra-07', label: 'Achievement: The Bright Side (10 pts)', category: 'ra-challenge', regionId: 'aquaria', missable: true, tab: 'achievements', stopId: 'ra-07' },
   {
     id: 'ra-08',
-    label: 'RA: Illiterate — No-Magic Dark King (25 pts)',
-    spoilerLabel: 'RA: Illiterate — No-Magic Final Boss (25 pts)',
+    label: 'Achievement: Illiterate — No-Magic Dark King (25 pts)',
+    spoilerLabel: 'Achievement: Illiterate — No-Magic Final Boss (25 pts)',
     category: 'ra-challenge',
     regionId: 'endgame',
     missable: true,
@@ -148,8 +148,8 @@ const RA_CHALLENGE_TRACKABLES: TrackableItem[] = [
   },
   {
     id: 'ra-09',
-    label: 'RA: Paper Tiger — Dark King Cure Overflow (2 pts)',
-    spoilerLabel: 'RA: Paper Tiger — Final Boss Cure Overflow (2 pts)',
+    label: 'Achievement: Paper Tiger — Dark King Cure Overflow (2 pts)',
+    spoilerLabel: 'Achievement: Paper Tiger — Final Boss Cure Overflow (2 pts)',
     category: 'ra-challenge',
     regionId: 'endgame',
     missable: true,
@@ -158,8 +158,8 @@ const RA_CHALLENGE_TRACKABLES: TrackableItem[] = [
   },
   {
     id: 'ra-10',
-    label: 'RA: The Black Hand — All Doom Castle Chests (10 pts)',
-    spoilerLabel: 'RA: The Black Hand — All Upper Tower Chests (10 pts)',
+    label: 'Achievement: The Black Hand — All Doom Castle Chests (10 pts)',
+    spoilerLabel: 'Achievement: The Black Hand — All Upper Tower Chests (10 pts)',
     category: 'ra-challenge',
     regionId: 'endgame',
     missable: true,

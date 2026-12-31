@@ -40,7 +40,7 @@ export function FocusTowerWorldSchematic({
       stopId: 'wt-08-fireburg-mine',
       title: '3. Fireburg · Fire',
       sub: 'Mine · Volcano · Lava Dome',
-      badge: 'BF #13 Gemini · Mega Grenade',
+      badge: 'Battlefield #13 · Mega Grenade',
       x: 494,
       y: 48,
       w: 220,
@@ -73,7 +73,7 @@ export function FocusTowerWorldSchematic({
       stopId: 'wt-15-upper-focus-tower-fiends',
       title: endgameTitle,
       sub: endgameSub,
-      badge: 'Aegis Shield (B2F) · Cure Overflow',
+      badge: 'Aegis Shield (B2F)',
       x: 494,
       y: 178,
       w: 448,
@@ -86,7 +86,7 @@ export function FocusTowerWorldSchematic({
       <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
         <div>
           <p className="text-[11px] font-semibold uppercase tracking-widest text-[var(--accent-crystal)]">
-            Verified Focus Tower 4-Crystal Progression &amp; Cutoff Schematic
+            Focus Tower 4-Crystal Progression &amp; Missable Cutoff Map
           </p>
           <h3 className="font-display text-base font-bold text-[var(--ink-primary)]">
             4 Coins Unlock Focus Tower Doors · 3 Crests Unlock Warp Pads · Zero Missed Items
@@ -102,7 +102,7 @@ export function FocusTowerWorldSchematic({
           viewBox="0 0 960 272"
           className="h-auto min-w-[680px] w-full"
           role="group"
-          aria-label="Interactive Final Fantasy Mystic Quest progression schematic showing Foresta, Aquaria, Fireburg, Windia, Mac's Ship, and Upper Focus Tower"
+          aria-label="Route map from Foresta to Upper Focus Tower"
         >
           <defs>
             <marker id="ffmq-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">

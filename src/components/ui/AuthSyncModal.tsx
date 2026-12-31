@@ -21,6 +21,15 @@ interface AuthSyncModalProps {
 
 type AuthMode = 'signin' | 'signup' | 'reset';
 
+const SYNC_STATUS_LABELS: Record<SyncStatus, string> = {
+  idle: 'Waiting to sync',
+  syncing: 'Syncing…',
+  synced: 'Saved to your account',
+  conflict: 'Choose which progress to keep',
+  error: 'Could not sync',
+  'local-only': 'Saved on this device',
+};
+
 export function AuthSyncModal({
   open,
   onClose,
@@ -177,10 +186,10 @@ export function AuthSyncModal({
         <div className="flex items-start justify-between gap-3">
           <div>
             <p className="text-xs font-semibold uppercase tracking-widest text-[var(--accent-crystal)]">
-              FF-Guides Suite Cloud Sync
+              Cloud Account Sync
             </p>
             <h2 id="auth-modal-title" className="font-display text-xl font-bold text-[var(--ink-primary)]">
-              {user ? 'Cloud Sync Active' : 'Sign In to Sync Progress'}
+              {user ? 'Your Cloud Account' : isFirebaseConfigured ? 'Sign In to Sync Progress' : 'Guide Progress'}
             </h2>
           </div>
           <button
@@ -196,11 +205,11 @@ export function AuthSyncModal({
 
         {!isFirebaseConfigured ? (
           <div className="mt-4 rounded-xl border border-[var(--border-subtle)] bg-[var(--surface-elevated)] p-4 text-xs text-[var(--ink-secondary)]">
-            <p className="font-semibold text-[var(--ink-primary)]">Local-Only Offline Mode</p>
+            <p className="font-semibold text-[var(--ink-primary)]">Saved on This Device</p>
             <p className="mt-1">
-              Firebase credentials are not configured in this build. All checklist progress,
-              regional version settings, and Hero’s Journal notes are saved safely in your browser
-              and can be backed up via JSON Export/Import.
+              Cloud sync is unavailable right now. All checklist progress, regional version
+              settings, and Hero’s Journal notes are saved safely on this device and can be backed
+              up using Save Backup File and Load Backup File in Hero’s Journal.
             </p>
           </div>
         ) : user ? (
@@ -208,14 +217,12 @@ export function AuthSyncModal({
             <div className="rounded-xl border border-[var(--border-subtle)] bg-[var(--surface-elevated)] p-4 text-xs">
               <p className="text-[var(--ink-muted)]">Signed in as</p>
               <p className="mt-0.5 font-mono text-sm font-semibold text-[var(--ink-primary)]">
-                {user.email ?? user.displayName ?? 'Authenticated Account'}
+                {user.email ?? user.displayName ?? 'Signed-In Account'}
               </p>
               <p className="mt-2 text-[var(--ink-secondary)]">
-                Sync Status: <strong className="uppercase">{syncStatus}</strong>
+                Sync Status: <strong>{SYNC_STATUS_LABELS[syncStatus]}</strong>
               </p>
-              <p className="mt-1 text-[11px] text-[var(--ink-muted)]">
-                Path: <code>/users/&#123;uid&#125;/guides/ffmq</code>
-              </p>
+
             </div>
             {syncError && (
               <p role="alert" className="ffmq-callout-danger rounded-lg px-3 py-2 text-xs text-[var(--accent-danger)]">

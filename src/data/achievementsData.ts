@@ -1,38 +1,27 @@
 import type { RaChallengeEntry } from '../types/guide';
 
 export interface RaSetSummary {
-  gameId: number;
-  url: string;
   platform: string;
   totalAchievements: number;
   totalPoints: number;
   missableCount: number;
   subsetCount: number;
-  supportedRomName: string;
-  supportedRomMd5: string;
-  authors: string;
   saveBranchRoadmap: string;
 }
 
 export const RA_SET_SUMMARY: RaSetSummary = {
-  gameId: 909,
-  url: 'https://retroachievements.org/game/909',
-  platform: 'SNES / Super Famicom',
+  platform: 'SNES (US v1.1 / Rev 1)',
   totalAchievements: 51,
   totalPoints: 324,
   missableCount: 10,
   subsetCount: 0,
-  supportedRomName: 'Final Fantasy - Mystic Quest (USA) (Rev 1).sfc',
-  supportedRomMd5: 'f7faeae5a847c098d677070920769ca2',
-  authors: 'UNHchabo & suspect15',
   saveBranchRoadmap:
-    'Save Branch Plan: (1) Branch Slot 2 BEFORE opening Foresta’s Cure chest if doing the zero-spell "Illiterate" run; (2) Keep Slot 1 below Lv. 5 through Bone Dungeon for "No Grinding Allowed!" while grabbing Steel Shield + all Bone Dungeon chests; (3) Grab Falls Basin Heal spell before Snow Crab; (4) Keep a clean safety save outside Ice Pyramid, Lava Dome, Pazuzu’s Tower, and [[SPOILER:Upper Focus Tower|Doom Castle]] for each single-visit challenge.',
+    'Save Branch Plan: (1) Save a separate copy in Slot 2 BEFORE opening Foresta’s Cure chest if doing the "Illiterate" no-spell run; (2) Keep Slot 1 below Lv. 5 through Bone Dungeon for "No Grinding Allowed!" while grabbing Steel Shield and all Bone Dungeon chests; (3) Grab Falls Basin’s Heal spell before fighting Snow Crab; (4) Keep a clean safety save outside Ice Pyramid, Lava Dome, Pazuzu’s Tower, and [[SPOILER:Upper Focus Tower|Doom Castle]] for each single-visit challenge.',
 };
 
 export const RA_MISSABLE_CHALLENGES: RaChallengeEntry[] = [
   {
     id: 'ra-01',
-    raId: '8133',
     name: 'No Grinding Allowed!',
     points: 10,
     missable: true,
@@ -42,7 +31,6 @@ export const RA_MISSABLE_CHALLENGES: RaChallengeEntry[] = [
   },
   {
     id: 'ra-02',
-    raId: '449394',
     name: 'Bone Collector',
     points: 10,
     missable: true,
@@ -52,7 +40,6 @@ export const RA_MISSABLE_CHALLENGES: RaChallengeEntry[] = [
   },
   {
     id: 'ra-03',
-    raId: '449391',
     name: 'Never Saw It Coming',
     points: 10,
     missable: true,
@@ -62,7 +49,6 @@ export const RA_MISSABLE_CHALLENGES: RaChallengeEntry[] = [
   },
   {
     id: 'ra-04',
-    raId: '449392',
     name: 'Speak No Evil',
     points: 10,
     missable: true,
@@ -73,7 +59,6 @@ export const RA_MISSABLE_CHALLENGES: RaChallengeEntry[] = [
   },
   {
     id: 'ra-05',
-    raId: '449393',
     name: 'Death Unbecomes Us',
     points: 10,
     missable: true,
@@ -83,7 +68,6 @@ export const RA_MISSABLE_CHALLENGES: RaChallengeEntry[] = [
   },
   {
     id: 'ra-06',
-    raId: '449373',
     name: 'Duck and Cover',
     points: 5,
     missable: true,
@@ -93,7 +77,6 @@ export const RA_MISSABLE_CHALLENGES: RaChallengeEntry[] = [
   },
   {
     id: 'ra-07',
-    raId: '449365',
     name: 'The Bright Side',
     points: 10,
     missable: true,
@@ -103,7 +86,6 @@ export const RA_MISSABLE_CHALLENGES: RaChallengeEntry[] = [
   },
   {
     id: 'ra-08',
-    raId: '449400',
     name: 'Illiterate',
     points: 25,
     missable: true,
@@ -113,7 +95,6 @@ export const RA_MISSABLE_CHALLENGES: RaChallengeEntry[] = [
   },
   {
     id: 'ra-09',
-    raId: '449399',
     name: 'Paper Tiger',
     points: 2,
     missable: true,
@@ -124,7 +105,6 @@ export const RA_MISSABLE_CHALLENGES: RaChallengeEntry[] = [
   },
   {
     id: 'ra-10',
-    raId: '449398',
     name: 'The Black Hand',
     points: 10,
     missable: true,

@@ -55,7 +55,7 @@ export const COMPANION_STINTS: CompanionStintEntry[] = [
     equipment: 'Morning Star · Steel Helm · Flame Armor · Charm',
     spellsAndCharges: 'Life (White: 23 · Black: 0 · Wizard: 0)',
     tacticalNote:
-      'Heavy physical bruiser with 23 Life charges (full HP + full status cure in battle!), making him ideal for the RA "Speak No Evil" Lava Dome challenge.',
+      'Heavy physical bruiser with 23 Life charges (full HP + full status cure in battle!), making him ideal for the "Speak No Evil" Lava Dome achievement.',
   },
   {
     id: 'comp-05',
@@ -111,7 +111,7 @@ export const COMPANION_STINTS: CompanionStintEntry[] = [
     equipment: 'Bow of Grace · Steel Helm · Mystic Robe · Ether Shield · Magic Ring',
     spellsAndCharges: 'Cure, Heal, Life, Fire, Blizzard, Aero*, Thunder, White (White: 40 · Black: 20 · Wizard: 10)',
     tacticalNote:
-      'Endgame powerhouse (99 Magic, 40W/20B/10Wz charges). *Aero coding quirk: Phoebe’s 2nd stint only casts Aero on Auto when Wizard charges are spent. WARNING: Her 99-MAG Cure heals 79,200 HP (floor(1.5×99)=148 → 198%; wraps to 53,664 > 40,000), so NEVER cast Cure with Phoebe at full HP on [[SPOILER:the Final Boss|Dark King]]!',
+      'Endgame powerhouse (99 Magic, 40 White / 20 Black / 10 Wizard charges). *Aero quirk: Phoebe only casts Aero on Auto control once her Wizard charges run out (you can always cast it manually). WARNING: Her 99-Magic Cure heals 79,200 HP (floor(1.5×99)=148 → 198%; wraps to 53,664 > 40,000), so NEVER cast Cure with Phoebe at full HP on [[SPOILER:the Final Boss|Dark King]]!',
   },
 ];
 
@@ -190,7 +190,7 @@ export const KEY_ITEMS: KeyItemEntry[] = [
     id: 'key-magic-mirror',
     category: 'Story Key',
     name: 'Magic Mirror',
-    location: 'Ice Pyramid 1F east side — red chest (skip until post-boss for RA "Never Saw It Coming").',
+    location: 'Ice Pyramid 1F east side — red chest (skip until after the boss for the "Never Saw It Coming" achievement).',
     useAndDestination: 'Makes invisible enemies inside Ice Pyramid permanently visible.',
   },
   {

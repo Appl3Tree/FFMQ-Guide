@@ -59,7 +59,7 @@ export interface BossGuide {
   name: string;
   spoilerAlias?: string;
   hp: string;
-  partner: string;
+  partner?: string;
   weakness: string;
   statusThreats: string;
   strategy: string[];
@@ -72,7 +72,7 @@ export interface WalkthroughStop {
   regionLabel: string;
   title: string;
   spoilerTitle?: string;
-  partnerLabel: string;
+  partnerLabel?: string;
   cutoffWarning?: string;
   versionDelta?: { snesUs: string; jpPal: string };
   summary: string;
@@ -168,13 +168,12 @@ export interface BossBestiaryEntry {
 export interface VersionDiffEntry {
   id: string;
   edition: string;
-  releaseAndRom: string;
+  release: string;
   keyDifferences: string;
 }
 
 export interface RaChallengeEntry {
   id: string;
-  raId: string;
   name: string;
   points: number;
   missable: boolean;

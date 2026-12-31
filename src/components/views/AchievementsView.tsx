@@ -33,15 +33,15 @@ export function AchievementsView({
     <div className="space-y-5">
       <section id="ra-set-909" className="ffmq-card rounded-2xl p-5">
         <p className="text-[11px] font-semibold uppercase tracking-widest text-[var(--accent-wind)]">
-          RetroAchievements SNES Set #{RA_SET_SUMMARY.gameId} · {RA_SET_SUMMARY.totalAchievements} Achievements · {RA_SET_SUMMARY.totalPoints} Points ({RA_SET_SUMMARY.authors})
+          RetroAchievements (SNES) · {RA_SET_SUMMARY.totalAchievements} Achievements · {RA_SET_SUMMARY.totalPoints} Points
         </p>
         <h1 className="font-display text-xl font-bold text-[var(--ink-primary)]">
-          Missable Mastery Challenges ({doneCount}/{RA_MISSABLE_CHALLENGES.length})
+          Missable Challenges ({doneCount}/{RA_MISSABLE_CHALLENGES.length})
         </h1>
         <p className="mt-1.5 text-xs text-[var(--ink-secondary)]">
-          <strong>Required ROM:</strong> <code>{RA_SET_SUMMARY.supportedRomName}</code> (MD5:{' '}
-          <code>{RA_SET_SUMMARY.supportedRomMd5}</code>). US v1.0, JP, and PAL cartridges are not
-          hashed for this set. <strong>Subsets:</strong> {RA_SET_SUMMARY.subsetCount} (Base Set only).
+          <strong>Supported Version:</strong> US SNES v1.1 (Rev 1) only — US v1.0, JP, and PAL
+          versions are not supported by RetroAchievements. All {RA_SET_SUMMARY.totalAchievements}{' '}
+          achievements are in the main set (no bonus subsets).
         </p>
         <p className="ffmq-callout-fire mt-2.5 rounded-xl p-3 text-xs text-[var(--ink-primary)]">
           <SpoilerText text={RA_SET_SUMMARY.saveBranchRoadmap} spoilerSafe={spoilerSafe} />
@@ -68,7 +68,7 @@ export function AchievementsView({
                 </label>
                 <div className="flex items-center gap-1.5">
                   <span className="ffmq-badge-wind rounded px-2 py-0.5 font-mono text-[9.5px] font-bold">
-                    {r.points} pts · #{r.raId}
+                    {r.points} pts
                   </span>
                   {r.missable && (
                     <span className="ffmq-badge-danger rounded px-1.5 py-0.5 font-mono text-[9px] font-bold uppercase">

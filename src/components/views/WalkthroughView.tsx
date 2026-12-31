@@ -131,7 +131,7 @@ export function WalkthroughView({
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div>
             <p className="text-[11px] font-semibold uppercase tracking-widest text-[var(--accent-crystal)]">
-              Side-by-Side SNES 100% Route (Zero External Lookups)
+              Complete SNES 100% Step-by-Step Route
             </p>
             <h1 className="font-display text-xl font-bold text-[var(--ink-primary)]">
               4-Region &amp; Focus Tower Walkthrough ({visibleStops.length} Stops)
@@ -252,9 +252,11 @@ export function WalkthroughView({
                     <span className="font-mono text-xs font-bold text-[var(--accent-crystal)]">
                       STOP {stop.order} · {stop.regionLabel}
                     </span>
-                    <span className="ffmq-badge-earth rounded-md px-2 py-0.5 font-mono text-[10px] font-semibold">
-                      Partner: {stop.partnerLabel}
-                    </span>
+                    {stop.partnerLabel && (
+                      <span className="ffmq-badge-earth rounded-md px-2 py-0.5 font-mono text-[10px] font-semibold">
+                        Partner: {stop.partnerLabel}
+                      </span>
+                    )}
                   </div>
                   <h2 className="mt-1 font-display text-lg font-bold text-[var(--ink-primary)]">
                     <SpoilerText text={displayTitle} spoilerSafe={spoilerSafe} />
@@ -265,7 +267,7 @@ export function WalkthroughView({
               {stop.cutoffWarning && (
                 <div className="ffmq-callout-danger mt-3 rounded-xl px-3.5 py-2.5 text-xs text-[var(--ink-primary)]">
                   <strong className="font-mono uppercase tracking-wider text-[var(--accent-danger)]">
-                    Permanent Missable Guard:{' '}
+                    Before you go:{' '}
                   </strong>
                   <SpoilerText text={stop.cutoffWarning} spoilerSafe={spoilerSafe} />
                 </div>
@@ -368,7 +370,7 @@ export function WalkthroughView({
                       stop.boss.name
                     )}{' '}
                     <span className="font-mono text-[11px] font-normal text-[var(--accent-fire)]">
-                      ({stop.boss.hp} · Partner: {stop.boss.partner})
+                      ({stop.boss.hp}{stop.boss.partner && ` · Partner: ${stop.boss.partner}`})
                     </span>
                   </h3>
                   <div className="mt-2 grid gap-2 text-xs text-[var(--ink-secondary)] sm:grid-cols-2">
@@ -394,7 +396,7 @@ export function WalkthroughView({
               {stop.inlineEnemies.length > 0 && (
                 <div className="mt-4">
                   <p className="mb-1.5 font-mono text-[11px] font-semibold uppercase tracking-wider text-[var(--ink-muted)]">
-                    Inline Boss Stats (Click to Inspect Exact HP, Immunities &amp; Tactics)
+                    Boss Details (HP, Weaknesses &amp; Tactics)
                   </p>
                   <div className="flex flex-wrap gap-1.5">
                     {stop.inlineEnemies.map((enemyName) => {
@@ -449,11 +451,11 @@ export function WalkthroughView({
                                 onClick={() => void ensureBestiaryLoaded()}
                                 className="text-left font-semibold text-[var(--accent-danger)] underline"
                               >
-                                Offline — could not load Boss Codex chunk. Click to retry.
+                                Could not load boss info. Click to try again.
                               </button>
                             ) : (
                               <p className="text-[var(--ink-muted)]">
-                                {loadingBestiary ? 'Loading Boss Codex…' : `No entry for ${fallbackAlias}.`}
+                                {loadingBestiary ? 'Loading boss info…' : `No entry for ${fallbackAlias}.`}
                               </p>
                             )
                           ) : (

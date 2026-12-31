@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import {
+  MAX_IMPORT_BYTES,
   MAX_NOTES_LENGTH,
   parseBackupJson,
   sanitizeCompanionText,
@@ -53,6 +54,24 @@ function loadTelemetry(uid: string | null): HeroTelemetry {
     return sanitizeTelemetry(parsed as Partial<HeroTelemetry>);
   } catch {
     return { ...DEFAULT_TELEMETRY };
+  }
+}
+
+const BACKUP_TOO_LARGE = 'This backup file is too large. Choose a file no larger than 512 KB.';
+
+function backupErrorMessage(error: string): string {
+  switch (error) {
+    case 'Backup file is empty.':
+      return 'This backup file is empty.';
+    case 'Backup file exceeds the 512 KiB safety limit.':
+      return BACKUP_TOO_LARGE;
+    case 'Unsupported backup schemaVersion.':
+    case 'Backup is missing or uses an unsupported schemaVersion (expected 2).':
+      return 'This guide cannot load that backup file version.';
+    default:
+      return error.startsWith('This backup belongs to ')
+        ? 'This backup is for a different guide. Choose a Mystic Quest backup file.'
+        : 'Invalid backup file. Choose a backup file saved from this guide.';
   }
 }
 
@@ -146,15 +165,15 @@ export function NotesView({
     a.download = `ffmq-atlas-backup-${new Date().toISOString().slice(0, 10)}.json`;
     a.click();
     window.setTimeout(() => URL.revokeObjectURL(url), 1000);
-    setStatusMessage('Exported Mystic Quest backup JSON.');
+    setStatusMessage('Backup file download started.');
   };
 
   const handleImportFile = async (file: File | undefined) => {
     if (!file) return;
     setStatusMessage(null);
     setErrorMessage(null);
-    if (file.size > 512 * 1024) {
-      setErrorMessage('Backup file exceeds 512 KiB safety limit.');
+    if (file.size > MAX_IMPORT_BYTES) {
+      setErrorMessage(BACKUP_TOO_LARGE);
       return;
     }
     try {
@@ -163,14 +182,12 @@ export function NotesView({
       if (ownerUidRef.current !== importOwnerUid) return;
       const result = parseBackupJson(raw, allowedIds);
       if (!result.ok) {
-        setErrorMessage(result.error);
+        setErrorMessage(backupErrorMessage(result.error));
         return;
       }
       onReplaceState(result.state, importOwnerUid);
       setNotesDraft(result.state.notes);
-      setStatusMessage(
-        `Imported ${Object.keys(result.state.checked).length} tracked Crystal Atlas milestones.`,
-      );
+      setStatusMessage('Backup loaded. Your checklist, settings, and journal notes have been restored.');
     } catch {
       setErrorMessage('Could not read the selected backup file.');
     }
@@ -180,16 +197,16 @@ export function NotesView({
     <div className="space-y-5">
       <div className="ffmq-card rounded-2xl p-5">
         <p className="text-[11px] font-semibold uppercase tracking-widest text-[var(--accent-crystal)]">
-          Hero’s Journal · Run Telemetry · JSON Backup &amp; Cloud Sync
+          Your Journey
         </p>
         <h1 className="font-display text-xl font-bold text-[var(--ink-primary)]">
-          Personal Run Console &amp; Backup Manager
+          Hero’s Journal
         </h1>
       </div>
 
       <section className="ffmq-card rounded-2xl p-5">
         <h2 className="font-display text-base font-bold text-[var(--ink-primary)]">
-          Active Run Telemetry (Saved Per-Account on This Device)
+          Run Progress (Saved on This Device)
         </h2>
         <div className="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
           <label className="block text-xs">
@@ -253,7 +270,7 @@ export function NotesView({
       <section className="ffmq-card rounded-2xl p-5">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <h2 className="font-display text-base font-bold text-[var(--ink-primary)]">
-            Synced Journal Notes (Synced to Cloud When Signed In)
+            Journal Notes (Sync When Signed In)
           </h2>
           <span className="font-mono text-[11px] text-[var(--ink-muted)]">
             {notesDraft.length} / {MAX_NOTES_LENGTH}
@@ -266,26 +283,26 @@ export function NotesView({
             if (notesDraft !== state.notes) onUpdateNotes(notesDraft, ownerUid);
           }}
           rows={6}
-          placeholder="Track your Illiterate save slot, Bone Dungeon Steel Shield pickup, or remaining RA #909 dungeon chest runs…"
-          aria-label="Synced Journal Notes"
+          placeholder="Note where you saved, what you picked up, or what you want to do next…"
+          aria-label="Journal notes"
           className="ffmq-input mt-3 w-full rounded-xl p-3 text-sm"
         />
       </section>
 
       <section className="ffmq-card rounded-2xl p-5">
         <h2 className="font-display text-base font-bold text-[var(--ink-primary)]">
-          JSON Backup, Cloud Sync &amp; Reset
+          Backup File, Cloud Sync &amp; Reset
         </h2>
         <div className="mt-3 flex flex-wrap gap-2">
           <button type="button" onClick={handleExport} className="btn-primary rounded-xl px-4 py-2 text-xs font-semibold">
-            Export JSON Backup
+            Save Backup File
           </button>
           <button
             type="button"
             onClick={() => fileInputRef.current?.click()}
             className="btn-secondary rounded-xl px-4 py-2 text-xs font-semibold"
           >
-            Import JSON Backup
+            Load Backup File
           </button>
           <input
             ref={fileInputRef}
@@ -326,7 +343,7 @@ export function NotesView({
                     // ignore
                   }
                   setConfirmReset(false);
-                  setStatusMessage('Saved progress reset cleanly.');
+                  setStatusMessage('Your guide progress has been reset.');
                 }}
                 className="ffmq-btn-danger-solid rounded-xl px-4 py-2 text-xs font-bold"
               >

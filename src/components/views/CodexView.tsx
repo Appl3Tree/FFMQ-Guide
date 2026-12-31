@@ -57,7 +57,7 @@ export function CodexView({
     <div className="space-y-5">
       <div className="ffmq-card rounded-2xl p-5">
         <p className="text-[11px] font-semibold uppercase tracking-widest text-[var(--accent-danger)]">
-          All 17 Bosses (ROM-Verified Stats) · 16-Bit Cure Overflow Math · US v1.0 / v1.1 / JP / PAL / VC
+          All 17 Bosses · 16-Bit Cure Overflow Math · US v1.0 / v1.1 / JP / PAL / Virtual Console
         </p>
         <h1 className="font-display text-xl font-bold text-[var(--ink-primary)]">
           Boss Bestiary, Overflow Glitch &amp; Version Reference
@@ -66,9 +66,9 @@ export function CodexView({
         <div className="mt-3 flex flex-wrap gap-2">
           {(
             [
-              ['bosses', `17 Boss Dossiers (${filteredBosses.length})`],
+              ['bosses', `17 Boss Guides (${filteredBosses.length})`],
               ['overflow', '16-Bit Cure Overflow & Life Bug'],
-              ['versions', `Version & Regional Diffs (${VERSION_DIFFS.length})`],
+              ['versions', `Version & Regional Differences (${VERSION_DIFFS.length})`],
             ] as [CodexSubTab, string][]
           ).map(([id, label]) => (
             <button
@@ -144,7 +144,7 @@ export function CodexView({
           <DarkKingOverflowSchematic spoilerSafe={spoilerSafe} />
           <div className="ffmq-card rounded-2xl p-5 text-xs">
             <h2 className="font-display text-base font-bold text-[var(--ink-primary)]">
-              Step-by-Step 16-Bit Unsigned Overflow Breakdown
+              Step-by-Step 16-Bit Cure Overflow Breakdown
             </h2>
             <p className="mt-2 rounded-xl bg-[var(--surface-elevated)] px-3 py-2 font-mono text-[11px] font-bold text-[var(--accent-crystal)]">
               {DARK_KING_OVERFLOW_GUIDE.formula}
@@ -161,7 +161,7 @@ export function CodexView({
               <SpoilerText text={DARK_KING_OVERFLOW_GUIDE.phoebeNote} spoilerSafe={spoilerSafe} />
             </p>
             <p className="ffmq-callout-danger mt-2 rounded-xl p-3 text-[var(--ink-secondary)]">
-              <strong className="text-[var(--ink-primary)]">Life Spell Fact-Check:</strong>{' '}
+              <strong className="text-[var(--ink-primary)]">Life Spell Note:</strong>{' '}
               <SpoilerText text={DARK_KING_OVERFLOW_GUIDE.lifeSpellCorrection} spoilerSafe={spoilerSafe} />
             </p>
           </div>
@@ -176,7 +176,7 @@ export function CodexView({
                 {v.edition}
               </h2>
               <p className="mt-1 font-mono text-[10.5px] text-[var(--accent-crystal)]">
-                {v.releaseAndRom}
+                {v.release}
               </p>
               <p className="mt-2 leading-relaxed text-[var(--ink-secondary)]">
                 <SpoilerText text={v.keyDifferences} spoilerSafe={spoilerSafe} />

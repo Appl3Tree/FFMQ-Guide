@@ -89,7 +89,7 @@ export function useGuideProgress() {
       } catch {
         if (authSeqRef.current === pushSeq && userRef.current?.uid === targetUid) {
           setSyncStatus('error');
-          setSyncError('Cloud sync failed; progress is saved locally and will retry on next edit.');
+          setSyncError('Could not sync. Your progress stays on this device. We’ll try again the next time you make a change.');
         }
       }
     }, 650);
@@ -154,7 +154,7 @@ export function useGuideProgress() {
         if (!cancelled && authSeqRef.current === mySeq) {
           syncBlockedRef.current = true;
           setSyncStatus('error');
-          setSyncError('Could not reach cloud save — running safely in local-only mode.');
+          setSyncError('Could not load the progress from your account. Your progress stays on this device.');
         }
         return;
       }
@@ -166,7 +166,7 @@ export function useGuideProgress() {
         syncBlockedRef.current = true;
         setSyncStatus('error');
         setSyncError(
-          'Cloud save uses an incompatible schema version — kept safely intact in local-only mode.',
+          'This guide could not read the progress saved to your account. That save is unchanged, and your progress stays on this device.',
         );
         return;
       }
@@ -179,7 +179,7 @@ export function useGuideProgress() {
           } catch {
             if (!cancelled && authSeqRef.current === mySeq) {
               setSyncStatus('error');
-              setSyncError('Saved locally; initial cloud push will retry on next edit.');
+              setSyncError('Progress saved on this device. We’ll try saving it to your account the next time you make a change.');
             }
             return;
           }
@@ -258,7 +258,7 @@ export function useGuideProgress() {
       } catch {
         if (authSeqRef.current !== resolveSeq || userRef.current?.uid !== activeUser.uid) return;
         setSyncStatus('error');
-        setSyncError('Resolved locally; cloud push will retry on next edit.');
+        setSyncError('Your choice was saved on this device. We’ll try saving it to your account the next time you make a change.');
       } finally {
         resolvingConflictRef.current = false;
       }

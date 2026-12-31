@@ -124,7 +124,7 @@ const HUB_DOCS: SearchDoc[] = [
     category: 'Edition Lens',
     title: EDITION_META['snes-us'].label,
     subtitle: EDITION_META['snes-us'].platforms,
-    body: [EDITION_META['snes-us'].mechanicsNote, EDITION_META['snes-us'].raAndRomNote],
+    body: [EDITION_META['snes-us'].mechanicsNote, EDITION_META['snes-us'].achievementsNote],
     editionHint: 'snes-us',
   }),
   makeDoc({
@@ -136,7 +136,7 @@ const HUB_DOCS: SearchDoc[] = [
     subtitle: EDITION_META['jp-pal'].platforms,
     body: [
       'JP Final Fantasy USA PAL Mystic Quest Legend Life bug fixed kills undead Flamerus Rex [[SPOILER:Earth Trial Counterpart|Skullrus Rex]]',
-      EDITION_META['jp-pal'].raAndRomNote,
+      EDITION_META['jp-pal'].achievementsNote,
     ],
     editionHint: 'jp-pal',
   }),
@@ -145,7 +145,7 @@ const HUB_DOCS: SearchDoc[] = [
 const WALKTHROUGH_DOCS: SearchDoc[] = WALKTHROUGH_STOPS.map((stop) => {
   const fullBody = [
     stop.regionLabel,
-    stop.partnerLabel,
+    stop.partnerLabel ?? '',
     stop.summary,
     stop.cutoffWarning ?? '',
     stop.versionDelta?.snesUs ?? '',
@@ -157,7 +157,7 @@ const WALKTHROUGH_DOCS: SearchDoc[] = WALKTHROUGH_STOPS.map((stop) => {
   ];
   const safeBody = [
     stop.regionLabel,
-    stop.partnerLabel,
+    stop.partnerLabel ?? '',
     stop.summary,
     stop.cutoffWarning ?? '',
     stop.versionDelta?.snesUs ?? '',
@@ -178,7 +178,7 @@ const WALKTHROUGH_DOCS: SearchDoc[] = WALKTHROUGH_STOPS.map((stop) => {
     category: 'Walkthrough',
     title: `Stop ${stop.order}: ${stop.title}`,
     safeTitleOverride: stop.spoilerTitle ? `Stop ${stop.order}: ${stop.spoilerTitle}` : undefined,
-    subtitle: `${stop.regionLabel} · ${stop.partnerLabel}`,
+    subtitle: stop.partnerLabel ? `${stop.regionLabel} · ${stop.partnerLabel}` : stop.regionLabel,
     body: fullBody,
     safeBody,
   });
@@ -251,7 +251,7 @@ export function loadExtendedSearchDocs(): Promise<SearchDoc[]> {
           stopId: 'bf-glitches',
           category: 'Battlefield Glitches',
           title: 'Battlefield Glitches — Double Level-Up & 255-Wave Underflow',
-          subtitle: 'EXP final-wave double level-up & Gather Selfdestruct wave-10 underflow on BF #11',
+          subtitle: 'Level up twice on the last wave, and avoid 255 extra waves at Battlefield #11',
           body: bfMod.BATTLEFIELD_GLITCH_NOTES.flatMap((n) => [n.title, n.detail]),
         }),
       ];
@@ -296,7 +296,7 @@ export function loadExtendedSearchDocs(): Promise<SearchDoc[]> {
           stopId: 'gear-mechanics-notes',
           category: 'Mechanics',
           title: 'Gear, Spell & Chest Mechanics Notes',
-          subtitle: 'Attack scaling, Auto-Equip overwrite bug, Gaia’s Wind/Thunder bitmask, Silence bug & 201 brown boxes',
+          subtitle: 'Attack scaling, Auto-Equip overwrite bug, Gaia’s Wind/Thunder resistance, Silence bug & 201 brown boxes',
           body: armoryMod.GEAR_MECHANICS_NOTES,
         }),
       ];
@@ -344,7 +344,7 @@ export function loadExtendedSearchDocs(): Promise<SearchDoc[]> {
           stopId: 'dark-king-overflow',
           category: 'Mechanics',
           title: '[[SPOILER:Final Boss|Dark King]] 16-Bit Cure Overflow Guide (mod 65,536)',
-          subtitle: 'Exact Cure wrap math on 40,000 HP, Benjamin 32 MAG = 26,336 dmg & Phoebe 99 MAG clamp',
+          subtitle: 'How Benjamin’s Cure can reduce the boss’s 40,000 HP and why Phoebe’s Cure heals instead',
           body: [
             codexMod.DARK_KING_OVERFLOW_GUIDE.formula,
             ...codexMod.DARK_KING_OVERFLOW_GUIDE.steps,
@@ -359,8 +359,8 @@ export function loadExtendedSearchDocs(): Promise<SearchDoc[]> {
             stopId: ver.id,
             category: 'Version Differences',
             title: ver.edition,
-            subtitle: ver.releaseAndRom,
-            body: [ver.edition, ver.releaseAndRom, ver.keyDifferences],
+            subtitle: ver.release,
+            body: [ver.edition, ver.release, ver.keyDifferences],
             editionHint: ver.id === 'ver-jp-pal' ? 'jp-pal' : ver.id.startsWith('ver-us') ? 'snes-us' : undefined,
           }),
         ),
@@ -372,13 +372,11 @@ export function loadExtendedSearchDocs(): Promise<SearchDoc[]> {
           tab: 'achievements',
           stopId: 'ra-set-909',
           category: 'RetroAchievements',
-          title: `RetroAchievements Set #${raMod.RA_SET_SUMMARY.gameId} (${raMod.RA_SET_SUMMARY.totalAchievements} Cheevos · ${raMod.RA_SET_SUMMARY.totalPoints} pts)`,
-          subtitle: `US Rev 1 MD5 ${raMod.RA_SET_SUMMARY.supportedRomMd5} · ${raMod.RA_SET_SUMMARY.missableCount} Missables · ${raMod.RA_SET_SUMMARY.authors}`,
+          title: `RetroAchievements (${raMod.RA_SET_SUMMARY.totalAchievements} Achievements · ${raMod.RA_SET_SUMMARY.totalPoints} pts)`,
+          subtitle: `US SNES v1.1 (Rev 1) · ${raMod.RA_SET_SUMMARY.missableCount} Missable Challenges`,
           body: [
             raMod.RA_SET_SUMMARY.platform,
-            raMod.RA_SET_SUMMARY.supportedRomName,
-            raMod.RA_SET_SUMMARY.supportedRomMd5,
-            raMod.RA_SET_SUMMARY.authors,
+            'US SNES v1.1 Rev 1',
             raMod.RA_SET_SUMMARY.saveBranchRoadmap,
           ],
           editionHint: 'snes-us',
@@ -388,10 +386,10 @@ export function loadExtendedSearchDocs(): Promise<SearchDoc[]> {
             id: `doc-${ra.id}`,
             tab: 'achievements',
             stopId: ra.id,
-            category: 'RA Missable',
-            title: `${ra.name} (${ra.points} pts · RA #${ra.raId})`,
+            category: 'Missable Achievement',
+            title: `${ra.name} (${ra.points} pts)`,
             subtitle: ra.requirement,
-            body: [ra.raId, ra.requirement, ra.strategyAndSaveBranch, 'missable retroachievements'],
+            body: [ra.requirement, ra.strategyAndSaveBranch, 'missable retroachievements achievement'],
             editionHint: 'snes-us',
           }),
         ),

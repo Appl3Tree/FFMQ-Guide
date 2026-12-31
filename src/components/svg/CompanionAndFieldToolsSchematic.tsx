@@ -11,7 +11,7 @@ export function CompanionAndFieldToolsSchematic() {
       <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
         <div>
           <p className="text-[11px] font-semibold uppercase tracking-widest text-[var(--accent-earth)]">
-            Verified 4-Weapon Field Tools &amp; Exact 8-Stint Companion Rotation
+            4-Weapon Field Tools &amp; Complete 8-Stint Companion Order
           </p>
           <h3 className="font-display text-base font-bold text-[var(--ink-primary)]">
             Only Benjamin Gains EXP · Companions Have Fixed Levels, Gear &amp; Spell Charges

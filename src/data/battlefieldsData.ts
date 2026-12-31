@@ -11,7 +11,7 @@ export const BATTLEFIELDS: BattlefieldEntry[] = [
     enemies: 'Mad Plant, Poison Toad',
     reward: '54 EXP',
     rewardType: 'exp',
-    tip: 'Timing: Opens after Minotaur, but much faster after recruiting Tristam at Sand Temple (Axe Mad Plants, heal Poison in Foresta’s free bed). Postpone until after Flamerus Rex if attempting RA "No Grinding Allowed!" (beat Flamerus Rex below Lv. 5).',
+    tip: 'Opens after Minotaur. It is easier with Tristam from Sand Temple. Use your Axe on Mad Plants and Foresta’s free bed to clear Poison. For "No Grinding Allowed!", wait until you beat Flamerus Rex below Lv. 5.',
   },
   {
     id: 'bf-02',
@@ -23,7 +23,7 @@ export const BATTLEFIELDS: BattlefieldEntry[] = [
     enemies: 'Basilisk, Mad Plant, Poison Toad',
     reward: 'Charm (Accessory)',
     rewardType: 'unique',
-    tip: 'Timing: Clear with Tristam before Bone Dungeon (or after Flamerus Rex for RA "No Grinding Allowed!"). Unique Reward #1 of 5 — +5 MAG, +1 DEF; collect before Magic Ring so Auto-Equip does not overwrite.',
+    tip: 'Clear with Tristam before Bone Dungeon, or after Flamerus Rex for "No Grinding Allowed!". The Charm adds 5 Magic and 1 Defense. Get it before the Magic Ring so the game does not equip the weaker Charm over it.',
   },
   {
     id: 'bf-03',
@@ -35,7 +35,7 @@ export const BATTLEFIELDS: BattlefieldEntry[] = [
     enemies: 'Basilisk, Minotaur Zombie, Sand Worm',
     reward: '150 GP',
     rewardType: 'gp',
-    tip: 'Timing: Opens after Level Forest; best cleared after Bone Dungeon (or with Phoebe) en route to Focus Tower. Verified 150 GP (debunks legacy 54 GP / None guide typos). Cast Cure on Minotaur Zombies (watch Confusion) and Axe Sand Worms.',
+    tip: 'Opens after Level Forest. Clear it on your way to Focus Tower after Bone Dungeon, or come back with Phoebe. Cast Cure on Minotaur Zombies, watch for Confusion, and use the Axe on Sand Worms.',
   },
   {
     id: 'bf-04',
@@ -47,7 +47,7 @@ export const BATTLEFIELDS: BattlefieldEntry[] = [
     enemies: 'Mint Mint',
     reward: '99 EXP',
     rewardType: 'exp',
-    tip: 'Timing: First Aquaria field — skip solo and return immediately after recruiting Phoebe at Libra Temple (Bombs/Quake/Fire sweep Mint Mints). Verified 99 EXP (older guides erroneously print 99 GP).',
+    tip: 'Pass this field and come back after Phoebe joins at Libra Temple. Use Bombs, Quake, or Fire on the Mint Mints.',
   },
   {
     id: 'bf-05',
@@ -59,7 +59,7 @@ export const BATTLEFIELDS: BattlefieldEntry[] = [
     enemies: 'Giant Toad, Mint Mint',
     reward: '300 GP',
     rewardType: 'gp',
-    tip: 'Timing: Clear with Phoebe en route from Libra Temple to Aquaria. Easy early funding for Aquaria’s 200 GP Steel Helm; use Phoebe’s Heal for Giant Toad Poison/Paralyze instead of paying 95 GP at Aquaria’s Inn.',
+    tip: 'Clear with Phoebe between Libra Temple and Aquaria to pay for the 200 GP Steel Helm. Use Phoebe’s Heal to clear Poison or Paralysis from Giant Toads and save the 95 GP that the inn would cost.',
   },
   {
     id: 'bf-06',
@@ -71,7 +71,7 @@ export const BATTLEFIELDS: BattlefieldEntry[] = [
     enemies: 'Giant Toad, Mint Mint, Scorpion',
     reward: 'Magic Ring (Accessory)',
     rewardType: 'unique',
-    tip: 'Timing: Clear with Phoebe right before entering Aquaria (bring Black Magic charges — Scorpions are weak to Fire!). Unique Reward #2 of 5: +5 MAG, +3 DEF, Evade +3 (Silence resist is non-functional due to the Silence engine bug).',
+    tip: 'Clear with Phoebe just before Aquaria. Save a few Black Magic casts for Fire against Scorpions. The Magic Ring adds 5 Magic, 3 Defense, and 3 Evade. Its Silence protection has no effect because Silence is broken in this game.',
   },
   {
     id: 'bf-07',
@@ -83,7 +83,7 @@ export const BATTLEFIELDS: BattlefieldEntry[] = [
     enemies: 'Edgehog, Giant Toad, Scorpion',
     reward: '99 EXP',
     rewardType: 'exp',
-    tip: 'Timing: Clear with Phoebe right before Wintry Cave — both Edgehogs and Scorpions are weak to Fire. Verified 99 EXP (debunks legacy 99 GP typos).',
+    tip: 'Clear with Phoebe on the way to Wintry Cave. Both Edgehogs and Scorpions are weak to Fire.',
   },
   {
     id: 'bf-08',
@@ -95,7 +95,7 @@ export const BATTLEFIELDS: BattlefieldEntry[] = [
     enemies: 'Desert Hag',
     reward: '600 GP',
     rewardType: 'gp',
-    tip: 'Timing: Opens immediately after Wintry Cave (clear with Phoebe before returning to Libra Temple / Falls Basin). Desert Hags counter physical hits — blast them with Fire, Thunder, or Bombs for fast, counter-free kills.',
+    tip: 'Opens as soon as you clear Wintry Cave. Clear it with Phoebe before returning to Libra Temple. Use Fire, Thunder, or Bombs so the Desert Hags do not counter your strikes.',
   },
   {
     id: 'bf-09',
@@ -107,7 +107,7 @@ export const BATTLEFIELDS: BattlefieldEntry[] = [
     enemies: 'Desert Hag, Lamia, Mage',
     reward: '540 EXP',
     rewardType: 'exp',
-    tip: 'Timing: Opens immediately after clearing Falls Basin — great test range for new Jumbo Bombs. Fire melts Desert Hags/Mages, Thunder shreds Lamias; cure Lamia Sleep/Confusion with Heal. Verified 540 EXP (corrects 328/54 EXP legacy typos).',
+    tip: 'Opens as soon as you clear Falls Basin. Use your new Jumbo Bombs, Fire on Desert Hags and Mages, or Thunder on Lamias. Heal clears Sleep and Confusion from Lamia attacks.',
   },
   {
     id: 'bf-10',
@@ -119,7 +119,7 @@ export const BATTLEFIELDS: BattlefieldEntry[] = [
     enemies: 'Phanquid, Sphinx',
     reward: 'Exit (White Spell)',
     rewardType: 'unique',
-    tip: 'Timing: Opens after Ice Pyramid thaws Aquaria (easily cleared solo with Knight Sword + Jumbo Bombs; prioritize Sphinx to avoid Riddle Confusion). Unique Reward #3 of 5 — warps out of dungeons/towns and banishes non-boss foes (0 EXP/GP).',
+    tip: 'Opens when Ice Pyramid thaws Aquaria. The Knight Sword and Jumbo Bombs work well even without a partner. Defeat the Sphinx first to avoid its Riddle, which causes Confusion. Exit takes you out of dungeons and towns or removes a non-boss enemy for 0 EXP and 0 GP.',
   },
   {
     id: 'bf-11',
@@ -131,7 +131,7 @@ export const BATTLEFIELDS: BattlefieldEntry[] = [
     enemies: 'Freezer Crab, Gather',
     reward: '744 EXP',
     rewardType: 'exp',
-    tip: 'Timing: Opens after Ice Pyramid alongside BF #10 (links north to BF #18 after Lava Dome erupts). Warning: focus down Gathers first with Jumbo Bombs or Blizzard before they cast Selfdestruct. On Wave 10, dying simultaneously to Gather’s Selfdestruct and retrying triggers the 255-Wave Underflow Glitch.',
+    tip: 'Opens after Ice Pyramid, along with Battlefield #10. A path north to Battlefield #18 opens after Lava Dome erupts. On wave 10, if a Gather’s Selfdestruct ends the battle and wipes out your party, choosing Retry leaves 255 waves to fight. Save before entering and use Jumbo Bombs or Blizzard to beat Gathers first.',
   },
   {
     id: 'bf-12',
@@ -143,7 +143,7 @@ export const BATTLEFIELDS: BattlefieldEntry[] = [
     enemies: 'Jelly',
     reward: '900 GP',
     rewardType: 'gp',
-    tip: 'Timing: First Fireburg-region field right after exiting Focus Tower’s Water Door (can wait until Reuben joins in Fireburg). Jellies take heavy bonus damage from Jumbo Bombs.',
+    tip: 'The first field past Focus Tower’s Water Door. You can wait until Reuben joins in Fireburg. Jumbo Bombs deal extra damage to Jellies.',
   },
   {
     id: 'bf-13',
@@ -155,7 +155,7 @@ export const BATTLEFIELDS: BattlefieldEntry[] = [
     enemies: 'Jelly, Sting Rat',
     reward: 'Gemini Crest (Key Item)',
     rewardType: 'unique',
-    tip: 'Timing: Clear on approach to Fireburg (or right after recruiting Reuben). Key shortcut & 100% reward (#4 of 5): Gemini Crest unlocks Fireburg ↔ Aquaria fast travel, Sealed Temple ↔ Wintry Temple, and Alive Forest’s Gemini treehouse. Jumbo Bomb Jellies; Blizzard or Knight Sword Sting Rats before Poison Sting.',
+    tip: 'Clear on the way to Fireburg, or come back with Reuben. The Gemini Crest opens fast travel between Fireburg and Aquaria, between Sealed Temple and Wintry Temple, and to Alive Forest’s Gemini treehouse. Use Jumbo Bombs on Jellies and Blizzard or the Knight Sword on Sting Rats before they use Poison Sting.',
   },
   {
     id: 'bf-14',
@@ -167,7 +167,7 @@ export const BATTLEFIELDS: BattlefieldEntry[] = [
     enemies: 'Plant Man',
     reward: '816 EXP',
     rewardType: 'exp',
-    tip: 'Timing: Directly outside Fireburg — chop Plant Men with Axe/Fire and clear Bad Breath Paralyze with Heal. Shop planning (#14–#16): buy Fireburg’s 500 GP Battle Axe before collecting Giant’s Axe in Alive Forest, or the south-house vendor stops selling it.',
+    tip: 'Use an axe or Fire on Plant Men and Heal for Paralysis from Bad Breath. Buy the Battle Axe for 500 GP in Fireburg’s south house before getting the Giant’s Axe in Alive Forest. The shop stops selling it once you have the stronger axe.',
   },
   {
     id: 'bf-15',
@@ -179,7 +179,7 @@ export const BATTLEFIELDS: BattlefieldEntry[] = [
     enemies: 'Flazzard, Plant Man, Sting Rat',
     reward: '1,200 GP',
     rewardType: 'gp',
-    tip: 'Timing: Clear with Reuben (plus Battle Axe & Mega Grenades from Fireburg) en route to the Mine — Plant Men are weak to Battle Axe/Morning Star and Flazzards/Sting Rats to Blizzard. Verified 1,200 GP (corrects the 1,200 EXP wiki typo).',
+    tip: 'Clear on the way to the Mine with Reuben, the Battle Axe, and Mega Grenades. Use the Battle Axe or Morning Star on Plant Men and Blizzard on Flazzards and Sting Rats.',
   },
   {
     id: 'bf-16',
@@ -191,7 +191,7 @@ export const BATTLEFIELDS: BattlefieldEntry[] = [
     enemies: 'Flazzard, Red Cap',
     reward: 'Thunder (Wizard Spell)',
     rewardType: 'unique',
-    tip: 'Timing: Clear with Reuben directly before entering the Mine (Blizzard Flazzards, Battle Axe/Morning Star Red Caps before Stare Confusion or Hypno-sleep). Unique Reward #5 of 5 — dual Air+Water Wizard spell and the only single-targetable Wizard spell.',
+    tip: 'Clear with Reuben before entering the Mine. Use Blizzard on Flazzards and the Battle Axe or Morning Star on Red Caps before they can use Stare or Hypno-sleep. Thunder deals Air and Water damage and is the only Wizard spell you can aim at one enemy or the whole group.',
   },
   {
     id: 'bf-17',
@@ -203,7 +203,7 @@ export const BATTLEFIELDS: BattlefieldEntry[] = [
     enemies: 'Ghost, Red Bone, Zombie',
     reward: '1,200 EXP',
     rewardType: 'exp',
-    tip: 'Timing: Clear with Reuben after rescuing Arion in the Mine, right before entering the Volcano. All-undead waves: target enemies offensively with AoE Cure (or Cure Potions / White later) to shred Zombies, Ghosts (before they Multiply), and Red Bones.',
+    tip: 'Clear with Reuben after rescuing Arion and before entering the Volcano. Use Cure on the whole group of undead enemies, or use Cure Potions and, once you have it, White. Take out Ghosts before they use Multiply.',
   },
   {
     id: 'bf-18',
@@ -215,7 +215,7 @@ export const BATTLEFIELDS: BattlefieldEntry[] = [
     enemies: 'Iflyte, Stheno',
     reward: '1,068 EXP',
     rewardType: 'exp',
-    tip: 'Enter at full HP — all-ambush warning: every wave opens as an "Unexpected Attack" ambush. Timing: opens after Lava Dome’s eruption (links Fireburg to BF #11); sweep with White, Blizzard, and Reuben’s Life. Verified 1,068 EXP (not 1,086).',
+    tip: 'Enter at full HP. Every wave starts with an Unexpected Attack. The path from Fireburg to Battlefield #11 opens after Lava Dome erupts. Use White, Blizzard, and Reuben’s Life.',
   },
   {
     id: 'bf-19',
@@ -227,7 +227,7 @@ export const BATTLEFIELDS: BattlefieldEntry[] = [
     enemies: 'Ooze, Skuldier, Water Hag',
     reward: '2,808 EXP',
     rewardType: 'exp',
-    tip: 'Do not cast magic at Oozes — they reflect spells back. Timing: opens east of Kaidge Temple after Giant Tree drops you off (Light Temple is west). Use Mega Grenades or physical hits on Oozes and Aero on Skuldiers. Verified 2,808 EXP (highest single EXP payout; pairs with Double Level-Up Glitch).',
+    tip: 'Opens east of Kaidge Temple after the Giant Tree drops you off. Light Temple is to the west. Oozes reflect spells, so use Mega Grenades or weapons on them and Aero on Skuldiers. This is the largest Battlefield EXP bonus and a good spot to try leveling up twice on the last wave.',
   },
   {
     id: 'bf-20',
@@ -239,7 +239,7 @@ export const BATTLEFIELDS: BattlefieldEntry[] = [
     enemies: 'Vampire, Water Hag',
     reward: '2,700 EXP',
     rewardType: 'exp',
-    tip: 'Timing: Clear with Kaeli (Lv. 31) before Windia/Mount Gale, or with Phoebe (Lv. 34) before sailing Mac’s Ship. Beware occasional Unexpected Attack ambushes: Water Hags counter physical hits and cast Cure (use Giant’s Axe, White, or Mega Grenades); Vampires drain HP and confuse with Sonic Boom (weak to Aero). Verified 2,700 EXP.',
+    tip: 'Clear with Kaeli (Lv. 31) before Windia and Mount Gale, or with Phoebe (Lv. 34) before sailing Mac’s Ship. Some waves start with Unexpected Attack. Water Hags counter weapon strikes and cast Cure; use the Giant’s Axe, White, or Mega Grenades. Vampires drain HP and confuse with Sonic Boom. Hit them with Aero.',
   },
 ];
 
@@ -247,11 +247,11 @@ export const BATTLEFIELD_GLITCH_NOTES: { title: string; detail: string }[] = [
   {
     title: 'Double Level-Up Glitch (EXP Battlefields)',
     detail:
-      'If Benjamin gains a level from the enemies on the 10th (final) wave of any EXP-rewarding Battlefield, the post-clear bonus EXP reward unconditionally triggers a second level-up regardless of the EXP threshold remaining.',
+      'If Benjamin gains a level by beating the enemies in the last wave of an EXP Battlefield, the Battlefield’s bonus EXP immediately gives him another level. It works even if the bonus would not normally be enough to level up.',
   },
   {
-    title: '255-Wave Underflow Glitch (Battlefield #11 — Gather)',
+    title: '255 Extra Waves (Battlefield #11 — Gather)',
     detail:
-      'On the 10th wave of Battlefield #11 (North of Wintry Temple), if Gather’s Selfdestruct kills the party simultaneously as the final enemy dies and you choose Retry, the remaining wave counter underflows from 0 to 255 waves! Save beforehand and focus down Gathers first with Blizzard/Bombs.',
+      'On wave 10 north of Wintry Temple, if Gather’s Selfdestruct wipes out your party as the last enemy falls, choosing Retry leaves 255 waves to fight. Save before entering and beat Gathers first with Blizzard or Bombs.',
   },
 ];

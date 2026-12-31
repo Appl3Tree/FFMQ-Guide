@@ -47,19 +47,18 @@ export function HubView({
                 SNES 100% Crystal Atlas
               </span>
               <span className="ffmq-badge-fire rounded-full px-3 py-1 font-mono text-[11px] font-semibold">
-                {activeEdition.shortLabel} · 20 Battlefields · 12 Spells · RA #909
+                {activeEdition.shortLabel} · 20 Battlefields · 12 Spells · RetroAchievements
               </span>
             </div>
             <h1 className="font-display text-2xl font-bold tracking-tight text-[var(--ink-primary)] md:text-4xl">
               Final Fantasy Mystic Quest
             </h1>
             <p className="text-sm leading-relaxed text-[var(--ink-secondary)] md:text-base">
-              Definitive zero-missable companion across all <strong>4 Elemental Regions</strong>{' '}
-              (Foresta, Aquaria, Fireburg, Windia) &amp; the <strong>Focus Tower</strong>: all{' '}
-              <strong>20 verified 10-Wave Battlefields</strong>, <strong>12 Weapons</strong>,{' '}
-              <strong>12 Defensive Pieces</strong>, <strong>12 Spells</strong>,{' '}
-              <strong>4 Companions across 8 Stints</strong>, <strong>17 Bosses</strong>, the exact{' '}
-              <strong>16-Bit Cure Overflow</strong> math, and <strong>RetroAchievements #909</strong>.
+              Follow the story through <strong>Foresta, Aquaria, Fireburg, Windia,</strong> and{' '}
+              <strong>Focus Tower</strong> without missing anything. Find all <strong>20 Battlefields</strong>,{' '}
+              <strong>12 weapons</strong>, <strong>12 pieces of defensive gear</strong>, and{' '}
+              <strong>12 spells</strong>. Look up each of your <strong>4 companions</strong>, all{' '}
+              <strong>17 bosses</strong>, and the <strong>RetroAchievements</strong> you can miss.
             </p>
             <div className="flex flex-wrap gap-2 pt-1">
               <button
@@ -106,7 +105,7 @@ export function HubView({
               className="ffmq-progress mt-2.5 h-2.5 w-full"
             />
             <p className="mt-2 font-mono text-xs text-[var(--ink-secondary)]">
-              {progress.completed} / {progress.total} tracked milestones
+              {progress.completed} / {progress.total} checklist items
             </p>
             <div className="mt-4 grid grid-cols-2 gap-2 border-t border-[var(--border-subtle)] pt-3 text-xs">
               <div>
@@ -129,7 +128,7 @@ export function HubView({
       <section className="grid gap-4 lg:grid-cols-3">
         <div className="ffmq-card min-w-0 rounded-2xl p-5 lg:col-span-2">
           <p className="text-[11px] font-semibold uppercase tracking-widest text-[var(--accent-crystal)]">
-            Active Regional / Revision Lens
+            Game Version &amp; Region
           </p>
           <h2 className="font-display text-lg font-bold text-[var(--ink-primary)]">
             US SNES (v1.0 / v1.1 Rev 1) vs. JP (FF USA) &amp; PAL (Mystic Quest Legend)
@@ -162,8 +161,8 @@ export function HubView({
               <SpoilerText text={activeEdition.mechanicsNote} spoilerSafe={spoilerSafe} />
             </p>
             <p>
-              <strong className="text-[var(--ink-primary)]">ROM / RA #909:</strong>{' '}
-              {activeEdition.raAndRomNote}
+              <strong className="text-[var(--ink-primary)]">Achievements:</strong>{' '}
+              {activeEdition.achievementsNote}
             </p>
           </div>
         </div>
@@ -171,7 +170,7 @@ export function HubView({
         <div className="ffmq-card flex min-w-0 flex-col justify-between rounded-2xl p-5">
           <div>
             <p className="text-[11px] font-semibold uppercase tracking-widest text-[var(--accent-fire)]">
-              Playstyle &amp; Permanent Missable Guards
+              Choose What to Follow
             </p>
             <h2 className="font-display text-lg font-bold text-[var(--ink-primary)]">
               Guide Focus
@@ -197,7 +196,7 @@ export function HubView({
 
           <div className="mt-4 space-y-1.5 border-t border-[var(--border-subtle)] pt-3">
             <p className="font-mono text-[10.5px] font-bold uppercase tracking-wider text-[var(--ink-muted)]">
-              Critical Cutoff Gates
+              Crystal Progress &amp; Missables
             </p>
             {gates.map((g) => (
               <div key={g.id} className="flex items-center justify-between gap-2 text-xs">
@@ -221,7 +220,7 @@ export function HubView({
         <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
           <div>
             <p className="text-[11px] font-semibold uppercase tracking-widest text-[var(--accent-earth)]">
-              Region-by-Region Crystal Telemetry
+              Region-by-Region Crystal Progress
             </p>
             <h2 className="font-display text-lg font-bold text-[var(--ink-primary)]">
               4 Elemental Regions &amp; Focus Tower Endgame
@@ -265,7 +264,7 @@ export function HubView({
                   className="ffmq-progress mt-2 h-1.5 w-full"
                 />
                 <p className="mt-1 font-mono text-[10px] text-[var(--ink-muted)]">
-                  {stat.completed}/{stat.total} milestones
+                  {stat.completed}/{stat.total} items
                 </p>
               </button>
             );
