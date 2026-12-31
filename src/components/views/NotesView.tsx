@@ -326,7 +326,7 @@ export function NotesView({
                     // ignore
                   }
                   setConfirmReset(false);
-                  setStatusMessage('Progress and run telemetry reset cleanly.');
+                  setStatusMessage('Saved progress reset cleanly.');
                 }}
                 className="ffmq-btn-danger-solid rounded-xl px-4 py-2 text-xs font-bold"
               >

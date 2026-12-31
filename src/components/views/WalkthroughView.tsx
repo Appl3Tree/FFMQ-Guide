@@ -191,7 +191,7 @@ export function WalkthroughView({
       {visibleStops.length === 0 && (
         <div className="ffmq-callout-fire rounded-2xl p-6 text-center text-sm text-[var(--ink-primary)]">
           <p className="font-display text-base font-bold">
-            No stops match your current filter lens.
+            No stops match your current filter.
           </p>
           <div className="mt-3 flex flex-wrap justify-center gap-2">
             {guideMode === 'story' && onSetGuideMode && (
@@ -309,7 +309,7 @@ export function WalkthroughView({
                     </p>
                     {hiddenOptionalCount > 0 && (
                       <span className="font-mono text-[10px] text-[var(--ink-muted)]">
-                        {hiddenOptionalCount} optional EXP/GP battlefield{hiddenOptionalCount > 1 ? 's' : ''} hidden in Story + Cutoffs lens
+                        {hiddenOptionalCount} optional EXP/GP battlefield{hiddenOptionalCount > 1 ? 's' : ''} hidden in Story + Cutoffs
                       </span>
                     )}
                   </div>
@@ -394,7 +394,7 @@ export function WalkthroughView({
               {stop.inlineEnemies.length > 0 && (
                 <div className="mt-4">
                   <p className="mb-1.5 font-mono text-[11px] font-semibold uppercase tracking-wider text-[var(--ink-muted)]">
-                    Inline Boss Stat Dossiers (Click to Inspect Exact HP, Immunities &amp; Tactics)
+                    Inline Boss Stats (Click to Inspect Exact HP, Immunities &amp; Tactics)
                   </p>
                   <div className="flex flex-wrap gap-1.5">
                     {stop.inlineEnemies.map((enemyName) => {

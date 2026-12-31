@@ -56,7 +56,7 @@ export function HubView({
             <p className="text-sm leading-relaxed text-[var(--ink-secondary)] md:text-base">
               Definitive zero-missable companion across all <strong>4 Elemental Regions</strong>{' '}
               (Foresta, Aquaria, Fireburg, Windia) &amp; the <strong>Focus Tower</strong>: all{' '}
-              <strong>20 ROM-verified 10-Wave Battlefields</strong>, <strong>12 Weapons</strong>,{' '}
+              <strong>20 verified 10-Wave Battlefields</strong>, <strong>12 Weapons</strong>,{' '}
               <strong>12 Defensive Pieces</strong>, <strong>12 Spells</strong>,{' '}
               <strong>4 Companions across 8 Stints</strong>, <strong>17 Bosses</strong>, the exact{' '}
               <strong>16-Bit Cure Overflow</strong> math, and <strong>RetroAchievements #909</strong>.
