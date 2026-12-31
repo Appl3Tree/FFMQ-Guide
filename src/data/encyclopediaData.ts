@@ -89,9 +89,9 @@ export const BESTIARY_ENTRIES: BossBestiaryEntry[] = [
     expAndGp: '504 EXP · 15 GP',
     weakness: 'None',
     immunities: 'Fire, Silence, Sleep, Paralysis, Petrify, Doom',
-    statusThreats: 'Hypno-sleep (Sleep), Flame Pillar (heavy party Fire AoE), Dragon Cut, Beam, Fire',
+    statusThreats: 'Blind counter (reported), Hypno-sleep (Sleep), Flame Pillar (heavy Fire damage to both allies), Dragon Cut, Beam, Fire',
     tactics:
-      'Partnered with Reuben (Lv. 23). Wipe the two Red Bones first with Thunder, Blizzard, or Mega Grenades while avoiding Fire (Jinn resists Fire). Hammer Jinn with Thunder, Quake, Battle Axe, and Morning Star, using Heal or Reuben’s Life spell for Hypno-sleep and Flame Pillar recovery.',
+      'With Reuben (Lv. 23), clear the two Red Bones first with Thunder, Blizzard, or Mega Grenades. Jinn resists Fire. Use Thunder or Quake if Blind makes your weapon strikes miss. Use Heal for Blind or Sleep and Cure to recover HP after Flame Pillar.',
   },
   {
     id: 'boss-08',

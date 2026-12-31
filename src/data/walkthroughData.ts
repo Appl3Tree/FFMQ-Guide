@@ -325,7 +325,7 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     title: 'Aquaria Wakewater & Falls Basin — Ice Pillar Route',
     partnerLabel: 'Phoebe (Lv. 15)',
     cutoffWarning:
-      'Before entering, check that you have the Steel Shield from Bone Dungeon B1F. In Falls Basin, walk around Snow Crab and open the red chest beside it for Heal before fighting or leaving. You may not be able to get back in after the fight, and Falls Basin closes for good when you restore the Crystal of Water.',
+      'Before entering, check that you have the Steel Shield from Bone Dungeon B1F. Walk around Snow Crab and open the red chest for Heal before fighting. You may not be able to return after Snow Crab (not confirmed), and Falls Basin closes for good after you restore the Crystal of Water.',
     versionDelta: {
       snesUs:
         'Save before entering on US v1.0: the music can loop and freeze the game. US v1.1 (Rev 1) fixes this freeze and is the version you need for RetroAchievements.',
@@ -342,7 +342,7 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
       'Bridge to Snow Crab: Push Pillar 2 up the center passage (9 tiles north, 5 east, 1 north) until it fills the gap east of Snow Crab. You can also move Pillar 2 below Pillar 3, then push Pillar 1 east and north into the boss gap.',
       'Climb the southeast stairs and jump north across the east bridge. Beat the Desert Hag and go through the upper ice tunnel for 10 Bombs. Defeat the Lamia, leave to the left, and jump west across the last pillar to Snow Crab’s ledge. Walk around the boss and open the red chest for the Heal spell now.',
       'Attack Snow Crab with Benjamin’s Axe while Phoebe uses Fire or Thunder on the two Desert Hags.',
-      'Jumbo Bombs: After the fight, Phoebe upgrades your Bombs. Jumbo Bombs have 112.5 Attack Power and can break tougher sealed doors and cracked floors. Drop one at the north door to reach Battlefield #9 and Ice Pyramid.',
+      'After Snow Crab, Phoebe gives you the Jumbo Bomb. Use it on the north door and take the upper exit straight toward Ice Pyramid, with Battlefield #9 along the way. Jumbo Bombs have 112.5 Attack Power and can break tougher sealed doors and cracked floors.',
     ],
     pickups: [
       {
@@ -585,10 +585,10 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
       hp: '6,000 HP (+ 2× Red Bone)',
       partner: 'Reuben (Lv. 23)',
       weakness: 'None (resists Fire)',
-      statusThreats: 'Hypno-sleep (Sleep), Flame Pillar (heavy Fire damage to both allies), Dragon Cut, Beam',
+      statusThreats: 'Blind counter (reported), Hypno-sleep (Sleep), Flame Pillar (heavy Fire damage to both allies), Dragon Cut, Beam',
       strategy: [
         'Use Thunder, Blizzard, or Mega Grenades to beat the two Red Bones. Avoid Fire because Jinn resists it.',
-        'Use Thunder, Quake, the Battle Axe, and Reuben’s Morning Star against Jinn. Clear Sleep with Heal. Reuben can use Life to clear Sleep and restore an ally’s HP in battle.',
+        'Use Thunder, Quake, the Battle Axe, or Reuben’s Morning Star against Jinn. Use Heal for Blind or Sleep, or switch to spells if your weapon strikes start missing. Reuben can use Life to clear status effects and restore an ally’s HP in battle.',
       ],
     },
     inlineEnemies: ['Jinn'],
@@ -765,7 +765,7 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
       'Giant Tree 4F: Go south past Skuldiers and an Ooze to the wall with three doors. Take the middle or left mouth. Chop clockwise through the mushrooms past the Oozes and climb out. Continue clockwise; grapple south for optional Bombs and Cure Potions. Climb the wall and stab the next mouth to reach 5F.',
       'Giant Tree 5F: Take the Cure and Heal Potions to the south and the Bombs and Heal Potions in the northwest. Climb north to Gidrah (13,000 HP and 2 Skuldiers). Use Aero or Thunder rather than Fire. Watch for Petrify from Stone Gas and Paralysis from Para Gas. Talk to the mouth behind Gidrah so the tree carries you to Windia, then cast Exit to leave it.',
       'Climb the wall in Kaidge Temple to talk to White and get 3 Cure Potions. Clear Battlefield #19 east of the temple (2,808 EXP). Use Mega Grenades or the Giant’s Axe on Oozes so they cannot reflect your attacks, and Aero on Skuldiers.',
-      'Clear Battlefield #20 south of Windia for 2,700 EXP. Some waves start with Unexpected Attack. Water Hags counter weapon strikes and cast Cure. Vampires drain HP and use Sonic Boom to confuse you, so take them out with Aero.',
+      'Clear Battlefield #20 south of Windia for 2,700 EXP. Enter healed up: some waves start with Unexpected Attack (how often is not confirmed). Water Hags counter weapon strikes and cast Cure. Vampires drain HP and use Sonic Boom to confuse you, so take them out with Aero.',
       'At Windia’s west house, buy the Cupid Locket for 300 GP (6 Defense, +5 Magic, blocks Confusion and Blind). The man there sells Explosives. Take Heal Potions and Bombs from the northeast house basement, Refreshers and Heal Potions from upstairs at the inn, and Heal Potions from upstairs in Otto’s east house with the weather vane. Ask Otto about Norma and Mount Gale.',
       'Pick up 3 Heal Potions at Windhole Temple southeast of Windia, then head to Mount Gale. Skip the first stairs. The second stairs lead to Heal Potions guarded by a Vampire. For the summit, take the third stairs past a Water Hag and climb two more flights past a Skuldier.',
       'Grapple north, jump east, go south past a Water Hag, and descend to a Vampire. Grapple east if you want Refreshers. Continue south down the stairs, then climb east past a Skuldier. Cross the broken bridge to the west past the Water Hag and grapple north to the northeast summit ledge. Beat the Vampire and open the red chest for the Apollo Helm (15 Defense and Fire resistance).',

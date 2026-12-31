@@ -239,7 +239,7 @@ export const BATTLEFIELDS: BattlefieldEntry[] = [
     enemies: 'Vampire, Water Hag',
     reward: '2,700 EXP',
     rewardType: 'exp',
-    tip: 'Clear with Kaeli (Lv. 31) before Windia and Mount Gale, or with Phoebe (Lv. 34) before sailing Mac’s Ship. Some waves start with Unexpected Attack. Water Hags counter weapon strikes and cast Cure; use the Giant’s Axe, White, or Mega Grenades. Vampires drain HP and confuse with Sonic Boom. Hit them with Aero.',
+    tip: 'Clear with Kaeli (Lv. 31) before Windia and Mount Gale, or with Phoebe (Lv. 34) before sailing Mac’s Ship. Enter healed up: some waves start with Unexpected Attack (how often is not confirmed). Water Hags counter weapon strikes and cast Cure; use the Giant’s Axe, White, or Mega Grenades. Vampires drain HP and confuse with Sonic Boom. Hit them with Aero.',
   },
 ];
 
