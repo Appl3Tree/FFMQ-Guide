@@ -49,5 +49,13 @@ for (const lazyMod of ['battlefieldsData', 'armorySpellsData', 'achievementsData
   }
 }
 
+for (const eagerEntry of ['src/App.tsx', 'src/components/views/WalkthroughView.tsx']) {
+  const src = fs.readFileSync(path.join(root, eagerEntry), 'utf8');
+  if (/^import\s+(?!type\b).*from\s+['"][^'"]*encyclopediaData['"]/m.test(src)) {
+    console.error(`[audit:search] FAIL: ${eagerEntry} statically imports lazy chunk encyclopediaData.`);
+    failed = true;
+  }
+}
+
 if (failed) process.exit(1);
 console.log(`[audit:search] PASS — all ${probes.length} search probes present & all 4 lazy chunks isolated.`);

@@ -151,11 +151,18 @@ export interface KeyItemEntry {
   useAndDestination: string;
 }
 
+export type BestiaryCategory =
+  | 'Regular Monster'
+  | 'Sub-Boss'
+  | 'Vile Four'
+  | 'Doom Castle Counterpart'
+  | 'Final Boss';
+
 export interface BossBestiaryEntry {
   id: string;
   name: string;
   spoilerAlias?: string;
-  category: 'Sub-Boss' | 'Vile Four' | 'Doom Castle Counterpart' | 'Final Boss';
+  category: BestiaryCategory;
   location: string;
   hp: string;
   expAndGp: string;

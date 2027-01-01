@@ -242,7 +242,7 @@ export function CommandPalette({
         <div className="flex items-center justify-between border-t border-[var(--border-subtle)] px-4 py-2 text-[11px] text-[var(--ink-muted)]">
           <span>
             {loadingExt
-              ? 'Loading Battlefields, Gear, Spells & Bosses…'
+              ? 'Loading Battlefields, Gear, Spells & Bestiary…'
               : `${allDocs.length} guide entries`}
           </span>
           <span className="font-mono">↑↓ navigate · Enter open</span>

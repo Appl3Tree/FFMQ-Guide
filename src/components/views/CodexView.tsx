@@ -15,6 +15,7 @@ interface CodexViewProps {
 }
 
 type CodexSubTab = 'bosses' | 'overflow' | 'versions';
+type BestiaryFilter = 'all' | 'bosses' | 'monsters';
 
 export function CodexView({
   spoilerSafe,
@@ -22,6 +23,7 @@ export function CodexView({
   onClearFocus,
 }: CodexViewProps) {
   const [subTab, setSubTab] = useState<CodexSubTab>('bosses');
+  const [bestiaryFilter, setBestiaryFilter] = useState<BestiaryFilter>('all');
   const [query, setQuery] = useState('');
 
   useEffect(() => {
@@ -29,7 +31,10 @@ export function CodexView({
     const id = focusRequest.id;
     if (id === 'dark-king-overflow') setSubTab('overflow');
     else if (VERSION_DIFFS.some((v) => v.id === id)) setSubTab('versions');
-    else setSubTab('bosses');
+    else {
+      setSubTab('bosses');
+      setBestiaryFilter('all');
+    }
     setQuery('');
     const timer = window.setTimeout(() => {
       document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'center' });
@@ -38,37 +43,56 @@ export function CodexView({
     return () => window.clearTimeout(timer);
   }, [focusRequest, onClearFocus]);
 
-  const q = query.trim().toLowerCase();
-  const filteredBosses = useMemo(
+  const totalBosses = useMemo(
+    () => BESTIARY_ENTRIES.filter((b) => b.category !== 'Regular Monster').length,
+    [],
+  );
+  const totalMonsters = BESTIARY_ENTRIES.length - totalBosses;
+
+  const searchableByIndex = useMemo(
     () =>
-      BESTIARY_ENTRIES.filter((b) => {
-        if (!q) return true;
+      BESTIARY_ENTRIES.map((b) => {
         const visibleName = spoilerSafe && b.spoilerAlias ? b.spoilerAlias : b.name;
-        const searchable = resolveSpoilerString(
-          `${visibleName} ${b.location} ${b.weakness} ${b.immunities} ${b.statusThreats} ${b.tactics}`,
+        const visibleCategory =
+          spoilerSafe && b.category === 'Doom Castle Counterpart'
+            ? 'Endgame Counterpart'
+            : b.category;
+        return resolveSpoilerString(
+          `${visibleName} ${visibleCategory} ${b.location} ${b.weakness} ${b.immunities} ${b.statusThreats} ${b.tactics}`,
           spoilerSafe,
         ).toLowerCase();
-        return searchable.includes(q);
       }),
-    [q, spoilerSafe],
+    [spoilerSafe],
+  );
+
+  const q = query.trim().toLowerCase();
+  const filteredEntries = useMemo(
+    () =>
+      BESTIARY_ENTRIES.filter((b, idx) => {
+        if (bestiaryFilter === 'bosses' && b.category === 'Regular Monster') return false;
+        if (bestiaryFilter === 'monsters' && b.category !== 'Regular Monster') return false;
+        if (!q) return true;
+        return searchableByIndex[idx].includes(q);
+      }),
+    [bestiaryFilter, q, searchableByIndex],
   );
 
   return (
     <div className="space-y-5">
       <div className="ffmq-card rounded-2xl p-5">
         <p className="text-[11px] font-semibold uppercase tracking-widest text-[var(--accent-danger)]">
-          All 17 Bosses · 16-Bit Cure Overflow Math · US v1.0 / v1.1 / JP / PAL / Virtual Console
+          Complete {BESTIARY_ENTRIES.length}-Enemy Bestiary · Cure Overflow Trick · US / JP / PAL / Virtual Console
         </p>
         <h1 className="font-display text-xl font-bold text-[var(--ink-primary)]">
-          Boss Bestiary, Overflow Glitch &amp; Version Reference
+          Enemy Bestiary, Cure Overflow &amp; Version Reference
         </h1>
 
-        <div className="mt-3 flex flex-wrap gap-2">
+        <div className="mt-3 flex flex-wrap gap-2" role="group" aria-label="Bestiary sections">
           {(
             [
-              ['bosses', `17 Boss Guides (${filteredBosses.length})`],
-              ['overflow', '16-Bit Cure Overflow & Life Bug'],
-              ['versions', `Version & Regional Differences (${VERSION_DIFFS.length})`],
+              ['bosses', `Bestiary (${filteredEntries.length} / ${BESTIARY_ENTRIES.length})`],
+              ['overflow', 'Cure Overflow & Life Bug'],
+              ['versions', `Version Differences (${VERSION_DIFFS.length})`],
             ] as [CodexSubTab, string][]
           ).map(([id, label]) => (
             <button
@@ -88,20 +112,67 @@ export function CodexView({
         </div>
 
         {subTab === 'bosses' && (
-          <input
-            type="search"
-            value={query}
-            onChange={(e) => setQuery(e.target.value)}
-            placeholder="Filter bosses by name, location, weakness, or status threat…"
-            aria-label="Filter boss bestiary"
-            className="ffmq-input mt-3 w-full rounded-xl px-3.5 py-2 text-xs"
-          />
+          <div className="mt-3 space-y-2.5">
+            <div className="flex flex-wrap gap-1.5" role="group" aria-label="Filter enemy type">
+              {(
+                [
+                  ['all', `All Enemies (${BESTIARY_ENTRIES.length})`],
+                  ['bosses', `Bosses (${totalBosses})`],
+                  ['monsters', `Regular Monsters (${totalMonsters})`],
+                ] as [BestiaryFilter, string][]
+              ).map(([filterId, label]) => (
+                <button
+                  key={filterId}
+                  type="button"
+                  aria-pressed={bestiaryFilter === filterId}
+                  onClick={() => setBestiaryFilter(filterId)}
+                  className={`rounded-lg px-2.5 py-1 text-xs font-semibold transition ${
+                    bestiaryFilter === filterId
+                      ? 'ffmq-badge-crystal'
+                      : 'border border-[var(--border-subtle)] bg-[var(--surface-elevated)] text-[var(--ink-secondary)] hover:text-[var(--ink-primary)]'
+                  }`}
+                >
+                  {label}
+                </button>
+              ))}
+            </div>
+            <input
+              type="search"
+              value={query}
+              onChange={(e) => setQuery(e.target.value)}
+              placeholder="Filter all 81 enemies by name, area, weakness, or status threat…"
+              aria-label="Filter enemy bestiary"
+              className="ffmq-input w-full rounded-xl px-3.5 py-2 text-xs"
+            />
+          </div>
         )}
       </div>
 
-      {subTab === 'bosses' && (
+      {subTab === 'bosses' && filteredEntries.length === 0 && (
+        <div
+          role="status"
+          aria-live="polite"
+          className="ffmq-card rounded-2xl p-5 text-center text-xs text-[var(--ink-secondary)]"
+        >
+          <p>
+            No enemies match &ldquo;{query}&rdquo;. Try another name, area, or weakness, or switch the filter back to All Enemies.
+          </p>
+          <button
+            type="button"
+            onClick={() => {
+              setQuery('');
+              setBestiaryFilter('all');
+            }}
+            className="btn-secondary mt-3 rounded-xl px-3.5 py-1.5 text-xs font-semibold"
+          >
+            Show All {BESTIARY_ENTRIES.length} Enemies
+          </button>
+        </div>
+      )}
+
+      {subTab === 'bosses' && filteredEntries.length > 0 && (
         <div className="grid gap-3 md:grid-cols-2">
-          {filteredBosses.map((b) => {
+          {filteredEntries.map((b) => {
             const safeName =
               spoilerSafe && b.spoilerAlias
                 ? `[[SPOILER:${b.spoilerAlias}|${b.name}]]`

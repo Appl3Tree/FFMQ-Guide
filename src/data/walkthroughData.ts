@@ -52,7 +52,7 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
       'Spell charges (MP): In battle, choose Spell, pick Cure, and select the ally you want to heal. Hold Down to heal both allies. The Magic Left numbers above your HP show how many White, Black, and Wizard Magic casts you have left. Each cast uses one charge of that type; rest at an inn or use a Seed to refill it.',
       'Return to Level Forest with Kaeli. She cuts down the tree blocking the path. Pick up another 3 Cure Potions from the refilled box. The west path has 2 Slimes and a Brownie guarding 3 Cure Potions; the east path by the glowing tree has a Slime and a Brownie guarding 3 Heal Potions. Fight these enemies to reach Lv. 2–3, or skip optional fights if aiming to beat the Bone Dungeon boss below Lv. 5.',
       'Approach the tree with the red-orange outline at the north end. Kaeli cuts it down and Minotaur attacks. After the fight, Minotaur poisons Kaeli. She gives Benjamin the Axe before her mother carries her home.',
-      'Weapons as field tools: Press L or R to switch the weapon Benjamin holds, then press A facing the obstacle to use it outside battle. Use your new Axe to chop small trees and mushrooms. Before leaving, chop the southwest trees and beat the Brownie for 3 Heal Potions, then chop the southeast trees for 3 Cure Potions.',
+      'Weapons as field tools: Press L or R to switch the weapon Benjamin holds, then press A facing the obstacle to use it outside battle. Use your new Axe to chop small trees and mushrooms. Before leaving, chop the southwest trees and beat the Brownie for 3 Heal Potions, then chop the southeast trees for 3 Cure Potions. Back in Foresta, you can now also chop the southeast trees for another 3 Cure Potions.',
       'Your first Battlefield: Exit north past Minotaur’s clearing. Stand on the gray tile directly north of Level Forest and press A to enter Battlefield #1 (54 EXP). A Battlefield has 10 waves, with one group of enemies per fight. You can leave to heal and resume where you stopped; it closes for good after you win all 10 fights and get the reward. It is easier with Tristam from Sand Temple; for "No Grinding Allowed!", wait until after Bone Dungeon.',
     ],
     pickups: [
@@ -92,7 +92,7 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
         'Keep an eye on Benjamin’s HP after Scream lowers his Defense. Kaeli has 3 White Magic charges and can use Life to revive Benjamin or restore his full HP.',
       ],
     },
-    inlineEnemies: ['Minotaur'],
+    inlineEnemies: ['Minotaur', 'Brownie', 'Slime', 'Mad Plant', 'Poison Toad'],
     storyModeEssential: true,
   },
   {
@@ -122,7 +122,7 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
       'Head north around the sand that pushes east. Fight the Skeleton and Gorgon, bomb the next rib cage, and beat the Minotaur Zombie before taking the south stairs.',
       'Lower B2F: Beat the Skeleton at the entrance, then go left past a Minotaur Zombie for 10 Ninja Stars. Bomb the east skull’s teeth and walk straight north for 3 Seeds. Return halfway down the rib cage, take the left fork, and fight the 2 Skeletons and Minotaur Zombie by the moving sand. Bomb the west skull’s teeth and head straight north to the red chest for Quake, Benjamin’s first Black Magic spell.',
       'Flamerus Rex: Go back to the west fork and beat the Minotaur Zombie on the right. Bomb the final east skull’s teeth, heal, and jump across the stone to the boss. When you win, the Crystal of Earth is restored and Tristam gives you the Elixir in exchange for keeping the treasure he came for.',
-      'Before leaving B2F, open the boxes for Cure Potions and 10 Bombs, then cross the east bone bridge to the red chest with the Sand Coin. Open every optional chest for "Bone Collector" before you leave Bone Dungeon; Tristam leaves at the boss-room exit, so take the way back to Foresta alone.',
+      'Before leaving B2F, open the boxes for Cure Potions and 10 Bombs, then cross the east bone bridge to the red chest with the Sand Coin. Open all 11 brown boxes and 3 red chests across 1F, B1F, and B2F without leaving for "Bone Collector"; Tristam leaves at the boss-room exit, so take the way back to Foresta alone.',
     ],
     pickups: [
       {
@@ -181,7 +181,7 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
         'In JP and PAL, Tristam can defeat Flamerus Rex in one Life cast.',
       ],
     },
-    inlineEnemies: ['Flamerus Rex'],
+    inlineEnemies: ['Flamerus Rex', 'Mad Plant', 'Poison Toad', 'Basilisk', 'Sand Worm', 'Skeleton', 'Roc', 'Gorgon', 'Minotaur Zombie'],
     storyModeEssential: true,
   },
   {
@@ -213,7 +213,7 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
         category: 'spell',
       },
     ],
-    inlineEnemies: [],
+    inlineEnemies: ['Basilisk', 'Minotaur Zombie', 'Sand Worm'],
     storyModeEssential: true,
   },
   {
@@ -238,7 +238,7 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
       'Wintry Cave 2F: Open the east boxes for Cure Potions and Arrows. Fight north to the upper-right fork, take the south turn for Heal Potions and Arrows, then climb the northeast stairs to lower 3F.',
       'Lower 3F: Follow the path under the ice sheet and open the Arrows box. Climb to the center platform and beat Squidite and its 2 Sparnas. Open the red chest that appears on the platform to get the Libra Crest. A crest lets you teleport when you step on a floor symbol that matches it.',
       'Leave Wintry Cave and clear Battlefield #8 just to the west (600 GP). Use Fire, Thunder, or Bombs on the Desert Hags so they do not counter your attacks.',
-      'Return to Libra Temple and refill Arrows or Bombs from its brown box. Step on the Libra symbol to reach Life Temple. Talk to White to the north for Wakewater, take 3 Cure Potions, and step back on the symbol to return.',
+      'Return to Libra Temple; its brown box gives 10 Arrows whenever Phoebe is in your party (or 10 Bombs when Benjamin is alone). Step on the Libra symbol to reach Life Temple. Talk to White to the north for Wakewater, take 3 Cure Potions, and step back on the symbol to return.',
     ],
     pickups: [
       {
@@ -314,7 +314,7 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
         'Squidite resists Earth, so skip Quake and use Fire, Bombs, Thunder, or the Bow of Grace. If Blackness blinds you, clear it with Phoebe’s Heal.',
       ],
     },
-    inlineEnemies: ['Squidite'],
+    inlineEnemies: ['Squidite', 'Mint Mint', 'Giant Toad', 'Scorpion', 'Edgehog', 'Centaur', 'Land Worm', 'Land Turtle', 'Sparna', 'Desert Hag'],
     storyModeEssential: true,
   },
   {
@@ -325,7 +325,7 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     title: 'Aquaria Wakewater & Falls Basin — Ice Pillar Route',
     partnerLabel: 'Phoebe (Lv. 15)',
     cutoffWarning:
-      'Before entering, check that you have the Steel Shield from Bone Dungeon B1F. Walk around Snow Crab and open the red chest for Heal before fighting. You may not be able to return after Snow Crab (not confirmed), and Falls Basin closes for good after you restore the Crystal of Water.',
+      'Before entering, check that you have the Steel Shield from Bone Dungeon B1F. Walk around Snow Crab and open the red chest for Heal before fighting, and grab the 10 Bombs box in the upper ice tunnel—exiting through the north door after Snow Crab seals Falls Basin, and restoring the Crystal of Water removes it from the map for good.',
     versionDelta: {
       snesUs:
         'Save before entering on US v1.0: the music can loop and freeze the game. US v1.1 (Rev 1) fixes this freeze and is the version you need for RetroAchievements.',
@@ -364,13 +364,13 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
       hp: '3,000 HP (+ 2× Desert Hag)',
       partner: 'Phoebe (Lv. 15)',
       weakness: 'Axe',
-      statusThreats: 'Stare (Confusion), Tornado (heavy late-fight AoE), Icy Foam, Giant Blade',
+      statusThreats: 'Stare (Confusion), Tornado (heavy late-fight damage to both allies), Icy Foam, Giant Blade',
       strategy: [
         'Use Phoebe’s Fire or Thunder on the two Desert Hags and Benjamin’s Axe on Snow Crab, which takes extra damage from axes.',
         'Use Heal or a Heal Potion right away if Stare confuses Benjamin so he does not hit Phoebe. Check both allies’ HP after Tornado.',
       ],
     },
-    inlineEnemies: ['Snow Crab'],
+    inlineEnemies: ['Snow Crab', 'Desert Hag', 'Lamia'],
     storyModeEssential: true,
   },
   {
@@ -385,19 +385,19 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     steps: [
       'Clear Battlefield #9 between Falls Basin and Ice Pyramid for 540 EXP. At the pyramid entrance, equip the Steel Sword with L or R and press A facing the glowing blue statue to open the door. Stab other statues inside to work switches and open hidden paths.',
       'Ice Pyramid 1F: Go east, south to the wall, east to the corner, then north in the rightmost lane to the red chest with the Magic Mirror. It reveals invisible enemies. For "Never Saw It Coming", leave this chest shut until after Ice Golem, then walk back down to get the mirror.',
-      'Optional 1F boxes: Find 10 Bombs one lane west of the mirror and Refreshers and Arrows in the southwest corner. The first false staircase leads to Heal Potions guarded by a Phanquid. The second leads to Arrows behind a hidden wall, past a Lamia.',
-      'From the southwest corner, take the east path past Desert Hag, Lamia, and Mage to the real stairs. On 2F, stab the statue behind the stairs to reach an Arrows box. Follow the west corridor past a Lamia, a Mage, and a Phanquid to 3F.',
+      'Optional 1F & false-stair 2F/3F boxes (required for "Fridge Raider" — open all 31 brown boxes and optional red chests in one visit): Grab 10 Bombs one lane west of the mirror and Refreshers + Arrows in the southwest corner. Check every false staircase on 1F to reach the isolated 2F rooms: the center room holds Heal Potions guarded by a Phanquid, the small north room and north glass corridor hold 2 Arrows boxes behind hidden walls past a Lamia, and the south tiled room holds 2 more Arrows boxes plus stairs up to a 3F dead-end room with 10 Arrows and 3 Heal Potions.',
+      'From the southwest corner, take the east path past Desert Hag, Lamia, and Mage to the real stairs. On 2F, stab the statue behind the stairs to reach the sixth 2F box (10 Arrows). Follow the west corridor past a Lamia, a Mage, and a Phanquid to 3F.',
       'On 3F, go right and down for Arrows. Jump over the second Arrows box to reach the Gather, then stab the southeast statue to open the west wall. Return to the stairs and go west, then south. The center room past the Stoney Roosts has Bombs and Arrows. Go east past another Stoney Roost through the open door, then left under the platform to the 4F stairs.',
-      'Noble Armor: Circle counterclockwise around 4F past Mage and Sphinx to reach 5F. Step off the west ledge to land in the sealed 4F room. Open the red chest for Noble Armor (12 Defense; resists Water and Poison). The brown boxes hold 40 Arrows, Refreshers, Heal Potions, and Cure Potions. Stab the statue to leave and climb back to 5F.',
+      'Noble Armor: Circle counterclockwise around 4F past Mage and Sphinx to reach 5F. Step off the west ledge to land in the sealed 4F room. Open the red chest for Noble Armor (12 Defense; resists Water and Poison). The 7 brown boxes hold 40 Arrows (4 boxes), Refreshers, Heal Potions, and Cure Potions. Stab the statue to leave and climb back to 5F.',
       'Optional 5F boxes: Jump across the two Bomb boxes and get the north Bombs past a Freezer Crab. Jump behind the dark-blue west wall for Cure Potions.',
-      'Knight Sword: Bomb the crack in the center platform on 5F and drop into the room with 6 statues on 1F. Stab any blue statue to fall into B1F. Fight out of the ring of enemies and open the red chest for the Knight Sword (45 Attack Power, +5 Speed). The brown boxes have Arrows, Cure Potions, and Heal Potions.',
-      'Use the Cat Claw to climb up to the decoy Ice Golem. Take the southeast stairs under the ice sheet and go northwest through the door with the Lamia. Climb the marked wall past the Sphinx. An optional statue opens drops to two Arrows boxes on 5F. Follow the icy path on 6F to the real Ice Golem.',
+      'Knight Sword: Bomb the crack in the center platform on 5F and drop into the room with 6 statues on 1F. Stab any blue statue to fall into B1F. Fight out of the ring of enemies and open the red chest for the Knight Sword (45 Attack Power, +5 Speed). The 3 brown boxes hold Arrows, Cure Potions, and Heal Potions.',
+      'Use the Cat Claw to climb up to the decoy Ice Golem. Take the southeast stairs under the ice sheet and go northwest through the door with the Lamia. Climb the marked wall past the Sphinx. An optional statue opens drops to two more Arrows boxes on 5F. Follow the icy path on 6F to the real Ice Golem.',
       'Beat Ice Golem with Fire to restore the Crystal of Water. Phoebe returns to Aquaria. Open the red chest for the River Coin and exit. Aquaria thaws, and Falls Basin disappears from the map for good.',
-      'Go down the steps by Aquaria’s inn and swim under Phoebe’s southwest house to Spencer’s Place. Follow the waterfall tunnels south to Spencer for the Venus Key. The door north of him leads to 3 Cure Potions if you climb the wall with the Cat Claw.',
+      'Go down the steps by Aquaria’s inn and swim under Phoebe’s southwest house to Spencer’s Place. Follow the waterfall tunnels south to Spencer for the Venus Key. The door north of him leads to 3 Cure Potions if you climb the wall with the Cat Claw—grab that box before your second visit in Stop 11, when a cave-in closes it for good.',
       'Clear Battlefield #10 north of Libra Temple for Exit. This White Magic spell takes you to the world map from inside a dungeon or town. In battle, it removes one enemy that is not a boss and gives no EXP or GP for it.',
       'Enter Focus Tower from upper Aquaria, past Wintry Temple. Go down from 3F to 2F, talk to White, and bomb the sealed door on the left. Use the Venus Key to open the red chest for the Venus Shield (10 Defense, blocks Paralysis), and take Blizzard from the red chest on the west side. Push the movable statue 2 tiles left, down to the bottom wall, and then left until it sits one tile to the right of the block.',
       'Leave the tower and clear Battlefield #11 north of Wintry Temple for 744 EXP. Save first and beat Gathers with Jumbo Bombs or Blizzard before they use Selfdestruct. If Selfdestruct ends wave 10 and wipes out your party, choosing Retry can leave you with 255 waves to fight.',
-      'Enter Focus Tower through the lower Aquaria entrance near Libra Temple. Go down to 1F and unlock the blue Water Door with the River Coin. Climb to 2F, head south and jump across the statue you moved. Go west and up the stairs, take the Cure Potions from the brown box, and leave through the north exit to Fireburg.',
+      'Enter Focus Tower through the lower Aquaria entrance near Libra Temple. Go down to 1F and unlock the blue Water Door with the River Coin. Climb to 2F, head south and jump across the statue you moved. Go west and up the stairs to 3F, take the Cure Potions from the brown box, and leave through the north exit to Fireburg.',
     ],
     pickups: [
       {
@@ -478,7 +478,7 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
         'Switch to Jumbo Bombs or the Knight Sword when you run low on Black Magic charges. Use Heal on anyone put to sleep and check both allies’ HP after Snowstorm or Stomp Stomp.',
       ],
     },
-    inlineEnemies: ['Ice Golem'],
+    inlineEnemies: ['Ice Golem', 'Desert Hag', 'Lamia', 'Mage', 'Stoney Roost', 'Sphinx', 'Gather', 'Phanquid', 'Freezer Crab'],
     storyModeEssential: true,
   },
   {
@@ -500,7 +500,7 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     steps: [
       'On the way to Fireburg, clear Battlefield #12 for 900 GP. Use Jumbo Bombs on the Jellies. Battlefield #13 gives you the Gemini Crest, which opens shortcuts between Fireburg and Aquaria and between Sealed Temple and Wintry Temple. Use your Axe on the Plant Men at Battlefield #14 east of town (816 EXP).',
       'In Fireburg, visit Reuben’s house to the left of the Hotel. Take 3 Refreshers from the box and talk to Reuben. He joins with 1,040 HP, the Morning Star, Flame Armor, and 23 Life casts. An old man outside the Hotel sells Explosives. Inside, rest for 95 GP, buy Seeds from the boy at the ticket booth and Cure Potions from the woman at the table, or talk to the band to hear them play.',
-      'Buy the Battle Axe in the south house for 500 GP. The Gemini pad in the basement takes you back to Aquaria. Climb down the wall in front of the Hotel and check the locked pit-house door. Then talk to Tristam at the back of the Hotel bar to get the Multi-Key. Return to the pit house, unlock the door, and speak to Arion’s friend for Mega Grenades.',
+      'Buy the Battle Axe in the south house for 500 GP. The Gemini pad in the basement takes you back to Aquaria. Climb down the wall in front of the Hotel with the Cat Claw—walk east and southeast through the hidden tunnel under the cliff for 3 Heal Potions, then check the locked pit-house door. Talk to Tristam at the back of the Hotel bar to get the Multi-Key. Return to the pit house, unlock the door, and speak to Arion’s friend for Mega Grenades.',
       'Throwing Mega Grenades: Equip them and press A to throw one across a gap at faraway boulders or doors. Unlike earlier Bombs, you do not leave them at your feet. Their Attack Power is always 162, regardless of level.',
       'Clear Battlefield #15 west of Fireburg for 1,200 GP. Use the Battle Axe on Plant Men and Blizzard on Flazzards and Sting Rats. Battlefield #16 south of the Mine gives Thunder, the first Wizard Magic spell Benjamin can learn. It is the only Wizard spell you can aim at a single enemy or at all enemies.',
       'The Mine: Ride the first upward conveyor belt and beat the Red Bone. For extra potions, bomb the cracked north doorway and climb down the opposite wall. Take Cure Potions on the left and Heal Potions on the right, then leave the cave.',
@@ -582,16 +582,16 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     ],
     boss: {
       name: 'Jinn',
-      hp: '6,000 HP (+ 2× Red Bone · 1,134 EXP total)',
+      hp: '6,000 HP (+ 2× Red Bone · 1,134 EXP · 39 GP total)',
       partner: 'Reuben (Lv. 23)',
       weakness: 'None (resists Fire)',
-      statusThreats: 'Flame Pillar (heavy Fire damage to both allies), Beam (Sleep), Hypno-sleep (Sleep), Dragon Cut',
+      statusThreats: 'Flame Pillar (heavy Fire damage to both allies), Hypno-sleep (Sleep), Dragon Cut, Beam; counters physical hits with Blind',
       strategy: [
-        'Use Thunder, Blizzard, or Mega Grenades to beat the two Red Bones (315 EXP each; combined with Jinn’s 504 EXP, the victory screen awards 1,134 EXP total). Avoid Fire because Jinn resists it.',
-        'Use Thunder, Quake, the Battle Axe, or Reuben’s Morning Star against Jinn. Use Heal to clear Sleep from Beam and Cure to recover HP after Flame Pillar. Reuben can also use Life to clear status effects and restore an ally’s HP in battle.',
+        'Use Thunder, Blizzard, or Mega Grenades to beat the two Red Bones (315 EXP / 12 GP each; combined with Jinn’s 504 EXP / 15 GP, the victory screen awards 1,134 EXP and 39 GP total). Avoid Fire because Jinn resists it.',
+        'Use Thunder, Quake, the Battle Axe, or Reuben’s Morning Star against Jinn. Use Heal to clear Sleep from Hypno-sleep or Blind from Jinn’s counterattack, and Cure to recover HP after Flame Pillar. Reuben can also use Life to clear status effects and restore an ally’s HP in battle.',
       ],
     },
-    inlineEnemies: ['Jinn'],
+    inlineEnemies: ['Jinn', 'Jelly', 'Sting Rat', 'Plant Man', 'Flazzard', 'Red Cap', 'Red Bone', 'Zombie'],
     storyModeEssential: true,
   },
   {
@@ -606,7 +606,7 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     steps: [
       'Stock up on Seeds in Fireburg and clear Battlefield #17 west of the Volcano for 1,200 EXP. Ghosts, Red Bones, and Zombies are undead, so press Up while aiming Cure to damage the whole group.',
       'White spell: From the Volcano entrance, climb the right stairs and beat the Werewolf at the doorway. Enter the dark passage and walk left to its west exit. The red chest contains White, a Wizard Magic spell that hits every enemy and is not tied to an element. No boss resists it.',
-      'Optional boxes near the entrance: A Ghost, Werewolf, and Red Bone guard Heal Potions and Refreshers on the raised ledge to the right. A Skeleton guards the cave with Bombs up the north stairs. Cure Potions are west of the left stairs.',
+      'Optional boxes near the entrance: A Ghost, Werewolf, and Red Bone guard Heal Potions and Refreshers on the raised ledge to the right. A Red Bone guards the cave with Bombs up the north stairs. Cure Potions are west of the left stairs.',
       'Find the Mask to see enemies in the fog. It is helpful but not required to reach the summit. From the entrance, climb the west stairs and jump east past a Red Bone, a Ghost, and a Nitemare. Head north into the gas, where enemies turn invisible.',
       'In the fog, go a little north, turn left down the steps, and enter the dark cave. Walk right through it to the Heal Potions box. Climb the east stairs (Bombs are straight ahead), then turn left up the next stairs out of the gas. Defeat the Ghost and Werewolf and open the red chest for the Mask. A Nitemare to the left guards more Cure Potions.',
       'To reach the summit, go back two screens into the fog and retrace the cave to the left. This time go up the middle stairs past the Nitemare. On the next screen, beat the Nitemare on the left, walk right through the cave past the Werewolf, and climb to the ledge with the Ghost. The right box has Cure Potions and the left has Heal Potions.',
@@ -643,7 +643,7 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
         'The Venus Shield blocks Paralysis from Para-Snake. Use Heal or Reuben’s Life to clear Petrify from Stone Gaze or Confusion from Screech Voice. Life also restores full HP in battle.',
       ],
     },
-    inlineEnemies: ['Medusa'],
+    inlineEnemies: ['Medusa', 'Red Bone', 'Ghost', 'Zombie', 'Nitemare', 'Werewolf'],
     storyModeEssential: true,
   },
   {
@@ -657,11 +657,11 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
       'Throw Mega Grenades across the lava to reach Life and the Moon Helm. Open the doors to Dualhead Hydra, then use the Sun Coin at Focus Tower to reach the Aero spell.',
     steps: [
       'For "Speak No Evil", save outside Lava Dome and stock 99 Mega Grenades, Cure Potions, and Heal Potions. Get through the dungeon and beat Dualhead Hydra in one visit. Do not reload during the attempt or cast any spell except Reuben’s Life.',
-      'East cave, Life spell: Go right from the entrance past Hot Wings and take the stairs down past a Ninja. Descend the next set of stairs and enter the east cave. Fight east and jump across the lava platforms. Throw a Mega Grenade at the blocking rock across the lava; a placed Bomb will not reach it. Beat the Stheno and open the red chest for Life (White Magic). Climb the north wall for 20 Bombs in the northwest, or take the southwest exit past an Iflyte for 3 Refreshers.',
-      'West cave, Moon Helm: Back outside, take the upper west stairs past two Ninjas to the upper-west cave. Fight north to the lava platforms and hop south toward the two boulders on the western platform. Throw a Mega Grenade to break them. Beat the Stheno, climb the northwest stairs, and open the boxes for Cure Potions and the red chest for the Moon Helm (9 Defense and Fire resistance). For 10 extra Bombs, cross the lava steps in the cave behind the Hot Wings to the left of the entrance.',
-      'Floor switch: In the west cave, head southeast past the Cure Potions, Heal Potions, and Refreshers, then down the stairs behind the Avizzard. You can also enter the lower-west cave from the outside stairs. Fight past Ninja, Fangpire, Adamant Turtle, and Iflyte to reach a ledge outside. Beat the lone Iflyte and step on the floor switch to open the large double doors below.',
-      'Go back through the cave, drop from the outer ledge to the lower rim, and beat the Avizzard. Go down the stairs and into the lower cave. The north and west paths have Cure and Heal Potions. Jump east through the break in the wall to get out. Climb the left stairs past an Avizzard and jump across the platforms past Hot Wings, Salamand, and Ninja to reach the double doors.',
-      'Defeat the Salamand in the center of the boss room. The southeast and northwest branches have Cure Potions. Heal up, beat Dualhead Hydra to restore the Crystal of Fire, and open the red chest for the Sun Coin. Jump to the right to leave.',
+      'East cave, Life spell (for "Hot Take", open all 30 brown boxes and optional red chests in Lava Dome without leaving): Go right from the entrance past Hot Wings, grab Cure Potions on the south cliff and 10 Bombs on the dead-end outer ledge, and take the stairs down past a Ninja. Enter the east cave, fight east, and jump across the lava platforms. Throw a Mega Grenade at the blocking rock across the lava; a placed Bomb will not reach it. Beat the Stheno and open the red chest for Life (White Magic). Climb the north wall for 20 Bombs (2 boxes), then take the southwest exit past an Iflyte for 3 Refreshers on the center drop-off ledge.',
+      'West cave, Moon Helm: Back outside, take the cave behind the Hot Wings to the left of the entrance for 10 Bombs across the lava steps. Then take the upper west stairs past two Ninjas into the upper-west cave. Fight north to the lava platforms and hop south toward the two boulders on the western platform. Throw a Mega Grenade to break them. Beat the Stheno, climb the northwest stairs, and open the Cure Potions box and the red chest for the Moon Helm (9 Defense and Fire resistance).',
+      'Floor switch & lower mazes: In the west cave, sweep the Lava River boxes (Cure Potions, Heal Potions, and Refreshers) plus the Split Corridor Cure Potions, then head down behind the Avizzard (or enter from the lower-west outside stairs). Sweep the Bare Maze (1 Cure Potions box and 3 Heal Potions boxes) and U-Bend Room (2 Cure Potions boxes) as you fight past Ninja, Fangpire, Adamant Turtle, and Iflyte to reach the outer switch ledge (Heal Potions box near the cliff). Beat the lone Iflyte and step on the floor switch to open the large double doors below.',
+      'Lower Gold Maze & Caldera Stairway: Drop from the outer ledge to the lower rim, beat the Avizzard, and enter the lower Gold Maze cave—it holds 6 brown boxes (3 Cure Potions and 3 Heal Potions across the northwest, north, northeast, center, southwest, and southeast alcoves). Jump east through the break in the wall, sweep the 4 Caldera Stairway boxes (Cure Potions, 10 Bombs, Heal Potions, 10 Bombs), then climb the left stairs past an Avizzard and hop across the platforms past Hot Wings, Salamand, and Ninja to reach the double doors.',
+      'Defeat the Salamand in the center of the boss room. Open both the northwest and southeast Cure Potions boxes. Heal up, beat Dualhead Hydra to restore the Crystal of Fire, and open the red chest for the Sun Coin. Jump to the right to leave.',
       'The eruption opens a bridge east to Battlefield #18 (1,068 EXP). Heal to full HP before entering. All 10 waves of Iflytes and Sthenos start with an Unexpected Attack.',
       'In Focus Tower 1F, use the Sun Coin at the purple Fire Door and talk to White. Take the stairs beside him through B1F to the separate B2F room. Beat the guards and open the red chest for Aero (Black Magic). If you want "The Black Hand" later, open this chest now. Go back up to 1F and leave to the south for Rope Bridge.',
     ],
@@ -708,7 +708,7 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
         'Reuben’s Life clears Petrify or Poison and restores full HP in one turn. It is the only spell allowed for "Speak No Evil".',
       ],
     },
-    inlineEnemies: ['Dualhead Hydra'],
+    inlineEnemies: ['Dualhead Hydra', 'Hot Wings', 'Ninja', 'Avizzard', 'Fangpire', 'Salamand', 'Adamant Turtle', 'Iflyte', 'Stheno'],
     storyModeEssential: true,
   },
   {
@@ -721,11 +721,11 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     summary:
       'Check both supply vines before leaving Rope Bridge. Get the Giant’s Axe in Alive Forest, then return to Aquaria for the Dragon Claw and bring Kaeli back to the Giant Tree.',
     steps: [
-      'Walk east onto Rope Bridge. Reuben charges a Mummy and falls onto a lower ledge. Fight the Mummy alone, then Tristam rejoins with 1,120 HP and the Charm. Before leaving to the east, climb down the second vine for 3 Cure Potions and the fifth and last vine for 3 Seeds. The bridge is one-way once you leave.',
-      'In Alive Forest, cut down the trees to the north if you want 3 Cure Potions guarded by a Mummy and Specter. Cut your way south past a Mummy and cross the bridge. Beat a Specter and chop west for 3 Heal Potions. To the south, beat another Specter and chop the lone tree to uncover a Gemini pad that takes you to a room in Foresta with 3 Refreshers.',
-      'Chop east to the bearded Giant Tree. It will not talk to Benjamin and Tristam; bring Kaeli back here. To the east, beat a Mummy and chop the lone tree to reach a Libra pad to a room with Ninja Stars. A Specter on the north path guards Refreshers.',
+      'Walk east onto Rope Bridge. Reuben charges a Mummy and falls onto a lower ledge. Fight the Mummy alone, then Tristam rejoins with 1,120 HP and the Charm. Before leaving to the east, climb down the second vine for 3 Cure Potions and the fifth and last vine for 3 Seeds (one of only two Seed brown boxes in the whole game). Grab both on your first crossing so you do not have to detour back down the vines.',
+      'In Alive Forest, cut down the trees to the north if you want 3 Cure Potions guarded by a Mummy and Specter. Cut your way south past a Mummy and cross the bridge. Beat a Specter and chop west for 3 Heal Potions. To the southwest, beat another Specter and chop the lone tree to uncover a Libra pad that warps you to a treehouse with 3 Refreshers.',
+      'Chop east to the bearded Giant Tree. It will not talk to Benjamin and Tristam; bring Kaeli back here. To the southeast, beat a Mummy and chop the lone tree to reach a Gemini pad that warps you to a treehouse with 10 Ninja Stars (or 10 Bombs later with Kaeli). A Specter on the northeast path guards 3 Refreshers, and a northeast Mobius pad opens up once you earn the Mobius Crest in Stop 14.',
       'Giant’s Axe: Check that you bought the 500 GP Battle Axe in Fireburg first. From the talking tree, chop west and south to the large dead stump. Defeat the Specter and Mummy and open the red chest. The Giant’s Axe is the strongest axe, with 105 base Attack Power.',
-      'Use the Gemini pad in Fireburg’s south house to return to Aquaria. Check on Kaeli in Phoebe’s house, then swim down to Spencer’s Place and talk to Spencer. Tristam leaves to hunt for treasure and gives you the Dragon Claw (80 Attack Power, +5 Magic). Phoebe comes in and accidentally caves in the tunnel.',
+      'Use the Gemini pad in Fireburg’s south house (or walk west across Rope Bridge and Focus Tower) to return to Aquaria. Check on Kaeli in Phoebe’s house, then swim down to Spencer’s Place. Before talking to Spencer, climb the north Cat Claw wall if you still want that 3 Cure Potions box—Phoebe accidentally caves in the tunnel right after Tristam gives you the Dragon Claw (80 Attack Power, +5 Magic) and leaves to hunt for treasure.',
       'Grappling with the Dragon Claw: Equip it with L or R, face a hook, post, or Y-shaped branch across a gap, and press A to pull yourself over. It still climbs marked walls when you hold A and move with the D-pad.',
       'Back upstairs in Phoebe’s house, Kaeli rejoins at Lv. 31 with 1,280 HP, the Giant’s Axe, and Cure, Heal, Life, and Aero. Return to Alive Forest; you can restock from any brown boxes. Talk to the Giant Tree with Kaeli and it opens its mouth.',
     ],
@@ -743,7 +743,7 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
         category: 'gear',
       },
     ],
-    inlineEnemies: [],
+    inlineEnemies: ['Mummy', 'Specter'],
     storyModeEssential: true,
   },
   {
@@ -760,13 +760,13 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
       'Giant Tree 2F, Meteor: Take the Heal Potions to the east and head south past the Live Oak, Snipion, and Mad Toad. Enter the east mushroom room. Chop left past a Mad Toad for Bombs and Cure Potions. Then chop south around the room past Mad Toads and a Snipion. Use Blizzard on the toads. Open the red chest for Meteor, an Earth spell that hits all enemies and uses Wizard Magic charges.',
       'Back at the 2F entrance, head west and grapple across the pit past a Live Oak. There are Cure Potions on the east side if you need them. Climb the wall and grapple west, then stab the closed mouth with your sword to open it.',
       'Giant Tree 3F: Take the Heal Potions to the right, or drop down and left for extra Cure and Heal Potions. Beat the Leech, grapple left, and fight 3 Leeches. Do not cast spells at Oozes; they send magic back at you. Stab the next mouth to open it.',
-      'In the 3F mushroom room, go northwest, climb, and drop down to the left past 2 Leeches to exit south. Climb down the southwest vine past a Mad Toad for Heal Potions, then stab the mouth to the north.',
+      'In the 3F mushroom room, chop up the second row for Cure and Heal Potions, then climb and drop down to the left past 2 Leeches to exit south. Grab the Refreshers on the west side, then climb down the southwest vine to the 2F dropdown ledge past a Mad Toad for Heal Potions, and stab the mouth to the north.',
       'On the next ledge, climb right to the edge of the marked wall. Release A to drop and immediately hold A again to catch the lower wall. Repeat that drop and catch twice to reach the Leech at the top right, then stab the mouth to 4F.',
-      'Giant Tree 4F: Go south past Skuldiers and an Ooze to the wall with three doors. Take the middle or left mouth. Chop clockwise through the mushrooms past the Oozes and climb out. Continue clockwise; grapple south for optional Bombs and Cure Potions. Climb the wall and stab the next mouth to reach 5F.',
-      'Giant Tree 5F: Take the Cure and Heal Potions to the south and the Bombs and Heal Potions in the northwest. Climb north to Gidrah (13,000 HP and 2 Skuldiers). Use Aero or Thunder rather than Fire. Watch for Petrify from Stone Gas and Paralysis from Para Gas. Talk to the mouth behind Gidrah so the tree carries you to Windia, then cast Exit to leave it.',
+      'Giant Tree 4F: Go south past Skuldiers and an Ooze to the wall with three doors. The first (west) mushroom room holds Cure Potions; the last (east) mushroom room leads clockwise past Oozes to Heal Potions and up to the upper 4F ledge. Grapple south for Bombs and Cure Potions, climb the wall to grab Cure and Heal Potions on the highest platform, and stab the mouth to reach 5F.',
+      'Giant Tree 5F: Take the Cure and Heal Potions to the south and the Bombs and Heal Potions in the northwest. Double-check that you picked up Meteor on 2F before fighting Gidrah (13,000 HP and 2 Skuldiers) so you do not have to climb back through the tree later. Use Aero or Thunder rather than Fire, and watch for Petrify from Stone Gas, Paralysis from Para Gas, and Blind/Petrify physical counters. Talk to the mouth behind Gidrah so the tree carries you to Windia, then cast Exit to leave it.',
       'Climb the wall in Kaidge Temple to talk to White and get 3 Cure Potions. Clear Battlefield #19 east of the temple (2,808 EXP). Use Mega Grenades or the Giant’s Axe on Oozes so they cannot reflect your attacks, and Aero on Skuldiers.',
-      'Clear Battlefield #20 south of Windia for 2,700 EXP. Enter healed up: some waves start with Unexpected Attack (how often is not confirmed). Water Hags counter weapon strikes and cast Cure. Vampires drain HP and use Sonic Boom to confuse you, so take them out with Aero.',
-      'At Windia’s west house, buy the Cupid Locket for 300 GP (6 Defense, +5 Magic, blocks Confusion and Blind). The man there sells Explosives. Take Heal Potions and Bombs from the northeast house basement, Refreshers and Heal Potions from upstairs at the inn, and Heal Potions from upstairs in Otto’s east house with the weather vane. Ask Otto about Norma and Mount Gale.',
+      'Clear Battlefield #20 south of Windia for 2,700 EXP. Enter healed up: waves here can start with an Unexpected Attack. Water Hags counter weapon strikes with Confusion and cast Cure. Vampires drain HP and use Sonic Boom to confuse you, so take them out with Aero.',
+      'At Windia’s west house, buy the Cupid Locket for 300 GP (6 Defense, +5 Magic, blocks Confusion and Blind). The man there sells Explosives. Take Heal Potions and 10 Bombs (or 10 Arrows once Phoebe joins later) from the northeast house basement, Refreshers and Heal Potions from upstairs at the inn, and Heal Potions from upstairs in Otto’s east house with the weather vane. Ask Otto about Norma and Mount Gale.',
       'Pick up 3 Heal Potions at Windhole Temple southeast of Windia, then head to Mount Gale. Skip the first stairs. The second stairs lead to Heal Potions guarded by a Vampire. For the summit, take the third stairs past a Water Hag and climb two more flights past a Skuldier.',
       'Grapple north, jump east, go south past a Water Hag, and descend to a Vampire. Grapple east if you want Refreshers. Continue south down the stairs, then climb east past a Skuldier. Cross the broken bridge to the west past the Water Hag and grapple north to the northeast summit ledge. Beat the Vampire and open the red chest for the Apollo Helm (15 Defense and Fire resistance).',
       'Beat the nearby Water Hag, jump left, and grapple back to the main ridge. Loop around to the middle of the summit. Heal up and beat Dullahan and the two Vampires to calm the winds.',
@@ -814,7 +814,7 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
         'Dullahan resists Fire. Use Meteor, White, Aero, and both Giant’s Axes instead. Keep enough White Magic charges for Life if Doom Dance knocks someone out. The Cupid Locket protects Benjamin from the Vampires’ Sonic Boom Confusion.',
       ],
     },
-    inlineEnemies: ['Gidrah', 'Dullahan'],
+    inlineEnemies: ['Gidrah', 'Dullahan', 'Mummy', 'Specter', 'Live Oak', 'Snipion', 'Mad Toad', 'Leech', 'Ooze', 'Skuldier', 'Water Hag', 'Vampire'],
     storyModeEssential: true,
   },
   {
@@ -834,9 +834,9 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
       '6F, Flare: Fight past the Sorcerer and Naga, pick up the Cure Potions, and defeat the Naga and Sorcerer on the left. Open the red chest for Flare, a Wizard Magic spell with 200×3 Fire power that hits all enemies.',
       '6F, elevator switch: Go right, bomb the cracked wall, and defeat the Naga and Sorcerer. Confront Pazuzu if he is there. Equip your Axe and press A facing the switch to block his elevator. Take the west exit near the Flare chest down to 5F, where the east ledge has Bombs and Heal Potions. Then descend to 4F.',
       '4F, Excalibur: Fight the Gargoyle and Chimera on the way south to the two doors. Defeat the Sorcerer at the east door, then the Chimeras and Sorcerer inside. The red chest holds Excalibur, the strongest sword (125 Attack Power, +5 Speed).',
-      '4F, elevator switch: Take the west door and bomb the wall. The Gargoyles guard Cure and Heal Potions. Chase Pazuzu out if he is there. Go a little west, then north past the Sorcerer and Chimera, and hit the switch with your Axe. Go down to 3F, grapple across with the Dragon Claw, and descend to 2F.',
+      '4F, elevator switch: Take the west door and bomb the wall. The Gargoyles guard Cure and Heal Potions. Chase Pazuzu out if he is there. Go a little west, then north past the Sorcerer and Chimera, and hit the switch with your Axe. Go down to 3F, grab the Cure Potions box on the 3F south ledge, grapple across with the Dragon Claw, and descend to 2F.',
       '2F, last switch: Fight the Naga and Gargoyle and head south to the hall. The east room has Cure and Heal Potions. Only bomb the west door if Pazuzu is hiding here; it forces him up to 3F. Hit the last switch with your Axe.',
-      'Go down to 1F and grapple to the main lobby. Return up the odd floors (1F, 3F, 5F). The enemies stay defeated. Corner Pazuzu on a floor where you blocked the elevator above and below him, usually 3F or 5F.',
+      '1F descent hidden boxes & cornering Pazuzu: Go down to 1F and grab the Cure Potions box at the foot of the stairs, then bomb the north wall nearby to uncover 3 hidden boxes (Cure Potions, Heal Potions, and Refreshers)—opening all 14 brown boxes and both gear/spell chests without leaving earns "Finders Keepers". Grapple back to the main lobby and climb the odd floors (1F, 3F, 5F), where defeated enemies stay gone, to corner Pazuzu between two blocked elevator switches (usually 3F or 5F).',
       'Beat Pazuzu. His PsychShield sends Black and Wizard Magic back at you, so switch to weapons when it goes up. The elevator takes you to 7F after the fight and the Crystal of Wind is restored. Open the red chest for the Sky Coin and cast Exit.',
     ],
     pickups: [
@@ -871,7 +871,7 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
         'Use Heal or Life if Stone Beak petrifies an ally. Skip Quake and Meteor because Pazuzu is immune to Earth.',
       ],
     },
-    inlineEnemies: ['Pazuzu'],
+    inlineEnemies: ['Pazuzu', 'Beholder', 'Garuda', 'Manticor', 'Sorcerer', 'Naga', 'Gargoyle', 'Chimera', 'Thanatos'],
     storyModeEssential: true,
   },
   {
@@ -890,13 +890,13 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
       'In Fireburg, talk to Arion in bed at Reuben’s house for the Thunder Rock. Give it to Otto to extend Rainbow Road north past Pazuzu’s Tower to Spencer’s Place North.',
       'At Spencer’s Place North, Reuben blasts the dam so Mac’s Ship can float. Go north and east into the water, swim left, and climb onto the ledge. Throw a Mega Grenade at the sealed wall from outside.',
       'Return to the entrance, jump left, bomb the door, and step on the Libra pad. Walk out through the hole you blasted and open the red chest for the Mobius Crest. Step on the nearby Mobius pad to get back to the entrance.',
-      'Talk to Kaeli at Otto’s house for the Captain Cap. You can use the Mobius pad in Kaidge Temple to visit White in Light Temple, or the pad in Alive Forest to find extra supplies. In Windia, go down to the northeast house’s basement. Take the Bombs and Heal Potions, then use the Mobius pad to reach Ship Dock and board Mac’s Ship.',
-      'On deck, skip the open stairs. An optional box at the southern bow holds 10 Bombs. From the steering wheel, go north past a Chimera and right past a Thanatos. Push the barrel at the center cabin down to uncover Heal Potions and clear the mast.',
+      'Talk to Kaeli at Otto’s house for the Captain Cap. Optional Mobius detours: use the Mobius pad in Kaidge Temple to visit White in Light Temple (swim through the secret east water passage there for 3 Cure Potions, and step outside for the "Lonely Island" achievement), and use the northeast Mobius pad in Alive Forest to reach the Mobius Treehouse for 3 Cure Potions and 3 Heal Potions. In Windia, go down to the northeast house’s basement, take the Heal Potions and 10 Bombs, then use the Mobius pad to reach Ship Dock and board Mac’s Ship.',
+      'On deck, an optional box at the southern bow holds 10 Bombs. If you want the ship’s 6 optional lower-ring supply boxes, take the open deck stairs down to B1F (2 Cure Potions boxes on Dragon Claw hook platforms) and drop through a B1F floor crack to B2F’s outer ring (3 boxes of 10 Bombs and 1 box of Heal Potions). Otherwise skip the open stairs: from the steering wheel, go north past a Chimera and right past a Thanatos, then push the barrel at the center cabin down to uncover Heal Potions and clear the mast.',
       'Climb the middle mast to the crossbar, move right, and climb the thick vertical rope. Cross left on the top beam and climb down the middle mast between the two Thanatos. Beat one for Heal Potions and go down the enclosed northwest hatch.',
       'Take the stairs to B2F, walk straight south past a Thanatos, and go up the south stairs to the B1F fork. The crack on the right path drops you back into the lower hold. Jump over it for 3 Refreshers, or skip that path.',
       'From the fork, take the left stairs down to lower B2F. Go south past a Gargoyle and up the last stairs to Captain Mac’s cabin. Open the red chest for Gaia’s Armor (15 Defense; resists Water, Wind, Thunder, Poison, and Sleep) before speaking to Mac. Showing the Captain Cap sends you back to Ship Dock.',
       'Warp back to Windia’s inn. Reuben’s old injury forces him to rest, and Phoebe rejoins for the rest of the game. She has 1,480 HP, 99 Magic, the Bow of Grace, the Ether Shield, and 40 White, 20 Black, and 10 Wizard charges.',
-      'Rest and speak to Captain Mac upstairs. Check your Steel Shield and Heal spell, and stock up to 99 each of Seeds, Cure Potions, and Heal Potions. Return to the now-empty ship and press A at the steering wheel to sail to [[SPOILER:Upper Focus Tower|Doom Castle]].',
+      'Rest and speak to Captain Mac upstairs. Check your Steel Shield and Heal spell, and stock up to 99 each of Seeds, Cure Potions, and Heal Potions (after rescuing Mac, sailors on Mac’s Ship B1F also sell Cure Potions for 25 GP and Seeds for 50 GP). Return to the now-empty ship and press A at the steering wheel to sail to [[SPOILER:Upper Focus Tower|Doom Castle]].',
     ],
     pickups: [
       {
@@ -924,7 +924,7 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
         category: 'gear',
       },
     ],
-    inlineEnemies: [],
+    inlineEnemies: ['Shadow', 'Manticor', 'Beholder', 'Naga', 'Gargoyle', 'Chimera', 'Thanatos'],
     storyModeEssential: true,
   },
   {
@@ -952,7 +952,7 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
       'Ice floor (4F), west statues: Beat the Shadow on the left and stab the entrance statue with Excalibur. Inside, go left, jump the gap, and stab the statue. Go through the door past a Phanquid, stab the next statue, and return to the entrance.',
       '4F, east statues: Go right, grapple east, and take the door to the Heal Potions box. Jump across the four-way pit and grapple south to stab the next statue. Cross the gap east, stab the statue in the right room, then return and beat the Phanquid. Go through the unlocked door to get Arrows. Beat the Freezer Crab and stab the statue.',
       '4F, last two boxes: Grapple back to the middle platform and enter the door you opened. Stab the statue, go through the left door, and stab the next statue. Jump west and circle through the building for Refreshers. Jump the gap and beat the Freezer Crab to reach the second Arrows box.',
-      '4F, boss: Head north and grapple east to [[SPOILER:the Ice Trial Counterpart|Stone Golem]] (10,000 HP) and two Cerberuses. Take out the Cerberuses first with White or Flare so they cannot use Doom Gaze or counter with Petri-touch. The boss uses Corrode Gas (Fatal), Stare (Confusion), Stone Block, and Thunder. After the fight, grapple south to the stairs.',
+      '4F, boss: Head north and grapple east to [[SPOILER:the Ice Trial Counterpart|Stone Golem]] (10,000 HP) and two Cerberuses. Take out the Cerberuses first with White or Flare so they cannot use Doom Gaze, Stone Gaze, or counter physical hits with Fatal (instant knockout). The boss uses Corrode Gas (Fatal), Stare (Confusion), Stone Block, and Thunder—or cast Exit to banish it for 0 EXP and 0 GP. After the fight, grapple south to the stairs.',
       'Fire floor (5F), four boxes: Go east to the southeast lava blocks. Jump north onto the island with the Iflyte, then west to the Stheno platform for Cure Potions and Arrows. Jump south to the Cerberus platform for Arrows and Heal Potions.',
       '5F, boss: Grapple west to the post, jump straight north across the lava blocks to the Iflyte, then go west, south, and east. Leave the southern Cerberus for your way out. Grapple east, beat the Stheno, and hop north to [[SPOILER:the Fire Trial Counterpart|Twinhead Wyvern]] (15,000 HP) with an Iflyte and a Stheno. Use Aero, Blizzard, Thunder, and White; skip Fire and Flare. Grapple west and then south past the Cerberus to return to the stairwell.',
       'Sky floor (6F), west box: Stepping off a ledge drops you back to 5F. Go north to the first fork, take the left path, and climb the southwest stairs. Follow the outer west walkway north to the northwest corner for Arrows. Return to the first fork.',
@@ -981,7 +981,7 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
         'Use either character’s Life spell right away if Doom Dance knocks out their ally.',
       ],
     },
-    inlineEnemies: ['Skullrus Rex', 'Stone Golem', 'Twinhead Wyvern', 'Zuh'],
+    inlineEnemies: ['Skullrus Rex', 'Stone Golem', 'Twinhead Wyvern', 'Zuh', 'Shadow', 'Cerberus', 'Gorgon', 'Minotaur Zombie', 'Phanquid', 'Freezer Crab', 'Iflyte', 'Stheno', 'Chimera', 'Thanatos'],
     storyModeEssential: true,
   },
   {

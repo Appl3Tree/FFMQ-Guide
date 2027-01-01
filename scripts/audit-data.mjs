@@ -40,6 +40,7 @@ const spCount = (as.match(/id:\s*'sp-/g) || []).length;
 const compCount = (co.match(/id:\s*'comp-\d{2}'/g) || []).length;
 const keyCount = (co.match(/id:\s*'key-/g) || []).length;
 const bossCount = (en.match(/id:\s*'boss-\d{2}'/g) || []).length;
+const monCount = (en.match(/id:\s*'mon-\d{2}'/g) || []).length;
 const raCount = (ac.match(/id:\s*'ra-\d{2}'/g) || []).length;
 
 if (stopCount !== 16) fail(`Expected 16 walkthrough stops, found ${stopCount}`);
@@ -50,9 +51,10 @@ if (spCount !== 12) fail(`Expected 12 Spells, found ${spCount}`);
 if (compCount !== 8) fail(`Expected 8 Companion stints, found ${compCount}`);
 if (keyCount !== 16) fail(`Expected 16 Key Items, found ${keyCount}`);
 if (bossCount !== 17) fail(`Expected 17 Bosses, found ${bossCount}`);
+if (monCount !== 64) fail(`Expected 64 Regular Monsters, found ${monCount}`);
 if (raCount !== 10) fail(`Expected 10 RA missable challenges, found ${raCount}`);
 
 if (failed) process.exit(1);
 console.log(
-  `[audit:data] PASS — ${stopCount} stops, ${bfCount} Battlefields, ${wpnCount} weapons, ${armCount} armor, ${spCount} spells, ${compCount} companion stints, ${keyCount} key items, ${bossCount} bosses, ${raCount} RA missables.`,
+  `[audit:data] PASS — ${stopCount} stops, ${bfCount} Battlefields, ${wpnCount} weapons, ${armCount} armor, ${spCount} spells, ${compCount} companion stints, ${keyCount} key items, ${bossCount} bosses + ${monCount} monsters (${bossCount + monCount} bestiary entries), ${raCount} RA missables.`,
 );

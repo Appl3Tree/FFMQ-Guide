@@ -101,11 +101,11 @@ export const NAV_TABS: {
   description: string;
 }[] = [
   { id: 'hub', label: 'Crystal Atlas Hub', shortLabel: 'Hub', description: '100% progress, Focus Tower map & permanent missable guards' },
-  { id: 'walkthrough', label: '4-Region Walkthrough', shortLabel: 'Walkthrough', description: '16 chronological stops, puzzles, missable warnings & inline boss tactics' },
+  { id: 'walkthrough', label: '4-Region Walkthrough', shortLabel: 'Walkthrough', description: '16 chronological stops, puzzles, missable warnings & inline enemy tactics' },
   { id: 'battlefields', label: '20 Battlefields', shortLabel: 'Battlefields', description: 'All 20 10-wave Battlefields, 5 unique rewards & exact EXP/GP' },
   { id: 'armory-spells', label: 'Armory & 12 Spells', shortLabel: 'Gear & Spells', description: '12 Weapons, 12 Defensive Gear pieces & 12 White/Black/Wizard Spells' },
   { id: 'companions', label: 'Companions & Keys', shortLabel: 'Companions', description: '4 Companions across 8 stints, 4 Coins, 3 Warp Crests & 9 Story Keys' },
-  { id: 'codex', label: '17 Bosses', shortLabel: 'Bosses', description: 'All 17 boss guides, game quirks, and version differences' },
+  { id: 'codex', label: 'Bestiary (81)', shortLabel: 'Bestiary', description: 'All 81 enemies (17 bosses & 64 monsters), game quirks, and version differences' },
   { id: 'achievements', label: 'Achievements (51)', shortLabel: 'Achievements', description: 'RetroAchievements (51 achievements / 324 points), 10 Missables & save-branch plan' },
   { id: 'notes', label: 'Hero’s Journal', shortLabel: 'Journal', description: 'Personal run progress, synced notes, backup file & Cloud Sync' },
 ];

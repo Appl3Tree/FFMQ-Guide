@@ -58,7 +58,8 @@ export function HubView({
               <strong>Focus Tower</strong> without missing anything. Find all <strong>20 Battlefields</strong>,{' '}
               <strong>12 weapons</strong>, <strong>12 pieces of defensive gear</strong>, and{' '}
               <strong>12 spells</strong>. Look up each of your <strong>4 companions</strong>, all{' '}
-              <strong>17 bosses</strong>, and the <strong>RetroAchievements</strong> you can miss.
+              <strong>81 enemies (17 bosses and 64 monsters)</strong>, and the{' '}
+              <strong>RetroAchievements</strong> you can miss.
             </p>
             <div className="flex flex-wrap gap-2 pt-1">
               <button

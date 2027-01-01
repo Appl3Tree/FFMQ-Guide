@@ -304,7 +304,7 @@ export function loadExtendedSearchDocs(): Promise<SearchDoc[]> {
       const codexDocs: SearchDoc[] = [
         ...codexMod.BESTIARY_ENTRIES.map((boss) => {
           const isCounterpart = boss.category === 'Doom Castle Counterpart';
-          const safeCategory = isCounterpart ? 'Upper Tower Trial Boss' : boss.category;
+          const safeCategory = isCounterpart ? 'Endgame Counterpart' : boss.category;
           return makeDoc({
             id: `doc-${boss.id}`,
             tab: 'codex',

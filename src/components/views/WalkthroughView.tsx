@@ -24,12 +24,32 @@ interface WalkthroughViewProps {
 const UNIQUE_BATTLEFIELD_IDS = new Set(['bf-02', 'bf-06', 'bf-10', 'bf-13', 'bf-16']);
 
 const BOSS_SPOILER_ALIASES: Record<string, string> = {
-  'Skullrus Rex': 'Earth Rematch Fiend',
-  'Stone Golem': 'Ice Rematch Fiend',
-  'Twinhead Wyvern': 'Fire Rematch Fiend',
-  Zuh: 'Wind Rematch Fiend',
-  'Dark King': 'Final Boss',
+  'Skullrus Rex': 'Earth Trial Counterpart (B2F)',
+  'Stone Golem': 'Ice Trial Counterpart (4F)',
+  'Twinhead Wyvern': 'Fire Trial Counterpart (5F)',
+  Zuh: 'Wind Trial Counterpart (6F)',
+  'Dark King': 'Final Boss (4 Forms)',
 };
+
+const BOSS_ENEMY_NAMES = new Set([
+  'Behemoth',
+  'Minotaur',
+  'Flamerus Rex',
+  'Squidite',
+  'Snow Crab',
+  'Ice Golem',
+  'Jinn',
+  'Medusa',
+  'Dualhead Hydra',
+  'Gidrah',
+  'Dullahan',
+  'Pazuzu',
+  'Skullrus Rex',
+  'Stone Golem',
+  'Twinhead Wyvern',
+  'Zuh',
+  'Dark King',
+]);
 
 export function WalkthroughView({
   checked,
@@ -151,7 +171,7 @@ export function WalkthroughView({
           </label>
         </div>
 
-        <div className="mt-3 flex flex-wrap gap-1.5">
+        <div className="mt-3 flex flex-wrap gap-1.5" role="group" aria-label="Filter walkthrough by region">
           <button
             type="button"
             aria-pressed={activeRegionFilter === 'all'}
@@ -393,43 +413,81 @@ export function WalkthroughView({
                 </div>
               )}
 
-              {stop.inlineEnemies.length > 0 && (
-                <div className="mt-4">
-                  <p className="mb-1.5 font-mono text-[11px] font-semibold uppercase tracking-wider text-[var(--ink-muted)]">
-                    Boss Details (HP, Weaknesses &amp; Tactics)
-                  </p>
-                  <div className="flex flex-wrap gap-1.5">
-                    {stop.inlineEnemies.map((enemyName) => {
-                      const key = `${stop.id}::${enemyName}`;
-                      const isOpen = Boolean(expandedEnemies[key]);
-                      const btnLabel =
-                        spoilerSafe && BOSS_SPOILER_ALIASES[enemyName]
-                          ? BOSS_SPOILER_ALIASES[enemyName]
-                          : enemyName;
-                      return (
+              {stop.inlineEnemies.length > 0 && (() => {
+                const openEnemies = stop.inlineEnemies.filter(
+                  (enemyName) => expandedEnemies[`${stop.id}::${enemyName}`],
+                );
+                return (
+                  <div className="mt-4">
+                    <div className="mb-1.5 flex flex-wrap items-center justify-between gap-2">
+                      <p className="font-mono text-[11px] font-semibold uppercase tracking-wider text-[var(--ink-muted)]">
+                        Enemies in This Stop (HP, Weaknesses &amp; Tactics)
+                      </p>
+                      {openEnemies.length >= 2 && (
                         <button
-                          key={key}
                           type="button"
-                          aria-expanded={isOpen}
-                          onClick={() => {
-                            void ensureBestiaryLoaded();
-                            setExpandedEnemies((prev) => ({ ...prev, [key]: !prev[key] }));
-                          }}
-                          className={`rounded-lg px-2.5 py-1 text-xs font-semibold transition ${
-                            isOpen
-                              ? 'ffmq-badge-crystal'
-                              : 'border border-[var(--border-subtle)] bg-[var(--surface-elevated)] text-[var(--ink-secondary)] hover:text-[var(--ink-primary)]'
-                          }`}
+                          onClick={() =>
+                            setExpandedEnemies((prev) => {
+                              const next = { ...prev };
+                              for (const name of openEnemies) {
+                                delete next[`${stop.id}::${name}`];
+                              }
+                              return next;
+                            })
+                          }
+                          className="font-mono text-[11px] font-semibold text-[var(--accent-crystal)] underline-offset-2 hover:underline"
                         >
-                          {btnLabel} {isOpen ? '▲' : '▼'}
+                          Collapse all ({openEnemies.length})
                         </button>
-                      );
-                    })}
-                  </div>
+                      )}
+                    </div>
+                    <div
+                      className="flex flex-wrap gap-1.5"
+                      role="group"
+                      aria-label={`Enemies in Stop ${stop.order}`}
+                    >
+                      {stop.inlineEnemies.map((enemyName, idx) => {
+                        const key = `${stop.id}::${enemyName}`;
+                        const panelId = `inline-enemy-${stop.id}-${idx}`;
+                        const isOpen = Boolean(expandedEnemies[key]);
+                        const isBoss = BOSS_ENEMY_NAMES.has(enemyName);
+                        const btnLabel =
+                          spoilerSafe && BOSS_SPOILER_ALIASES[enemyName]
+                            ? BOSS_SPOILER_ALIASES[enemyName]
+                            : enemyName;
+                        return (
+                          <button
+                            key={key}
+                            type="button"
+                            aria-expanded={isOpen}
+                            aria-controls={panelId}
+                            onClick={() => {
+                              void ensureBestiaryLoaded();
+                              setExpandedEnemies((prev) => ({ ...prev, [key]: !prev[key] }));
+                            }}
+                            className={`rounded-lg px-2.5 py-1.5 text-xs font-semibold transition ${
+                              isOpen
+                                ? 'ffmq-badge-crystal'
+                                : isBoss
+                                  ? 'border border-[var(--accent-fire)]/50 bg-[var(--surface-elevated)] text-[var(--ink-primary)] hover:border-[var(--accent-fire)]'
+                                  : 'border border-[var(--border-subtle)] bg-[var(--surface-elevated)] text-[var(--ink-secondary)] hover:text-[var(--ink-primary)]'
+                            }`}
+                          >
+                            {isBoss && (
+                              <span className="mr-1 font-mono text-[10px] uppercase text-[var(--accent-fire)]">
+                                Boss
+                              </span>
+                            )}
+                            {btnLabel}{' '}
+                            <span aria-hidden="true">{isOpen ? '▲' : '▼'}</span>
+                          </button>
+                        );
+                      })}
+                    </div>
 
-                  {stop.inlineEnemies
-                    .filter((enemyName) => expandedEnemies[`${stop.id}::${enemyName}`])
-                    .map((enemyName) => {
+                    {stop.inlineEnemies.map((enemyName, idx) => {
+                      if (!expandedEnemies[`${stop.id}::${enemyName}`]) return null;
+                      const panelId = `inline-enemy-${stop.id}-${idx}`;
                       const entry = bestiaryMap?.[enemyName];
                       const fallbackAlias =
                         spoilerSafe && BOSS_SPOILER_ALIASES[enemyName]
@@ -442,6 +500,7 @@ export function WalkthroughView({
                       return (
                         <div
                           key={`card-${stop.id}-${enemyName}`}
+                          id={panelId}
                           className="mt-2 rounded-xl border border-[var(--border-strong)] bg-[var(--surface-elevated)] p-3 text-xs"
                         >
                           {!entry ? (
@@ -451,11 +510,15 @@ export function WalkthroughView({
                                 onClick={() => void ensureBestiaryLoaded()}
                                 className="text-left font-semibold text-[var(--accent-danger)] underline"
                               >
-                                Could not load boss info. Click to try again.
+                                Could not load enemy info. Click to try again.
                               </button>
                             ) : (
-                              <p className="text-[var(--ink-muted)]">
-                                {loadingBestiary ? 'Loading boss info…' : `No entry for ${fallbackAlias}.`}
+                              <p
+                                role="status"
+                                aria-live="polite"
+                                className="text-[var(--ink-muted)]"
+                              >
+                                {loadingBestiary ? 'Loading enemy info…' : `No entry for ${fallbackAlias}.`}
                               </p>
                             )
                           ) : (
@@ -472,6 +535,10 @@ export function WalkthroughView({
                                 <strong className="text-[var(--ink-primary)]">Weakness:</strong> {entry.weakness} ·{' '}
                                 <strong className="text-[var(--ink-primary)]">Immunities:</strong> {entry.immunities}
                               </p>
+                              <p className="text-[var(--ink-secondary)]">
+                                <strong className="text-[var(--ink-primary)]">Status Threats:</strong>{' '}
+                                <SpoilerText text={entry.statusThreats} spoilerSafe={spoilerSafe} />
+                              </p>
                               <p className="text-[var(--ink-primary)]">
                                 <SpoilerText text={entry.tactics} spoilerSafe={spoilerSafe} />
                               </p>
@@ -480,8 +547,9 @@ export function WalkthroughView({
                         </div>
                       );
                     })}
-                </div>
-              )}
+                  </div>
+                );
+              })()}
             </article>
           );
         })}
